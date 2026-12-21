@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAB | Take Away Bibliographies</title>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230a0a0a'/%3E%3Crect x='6' y='6' width='52' height='52' fill='none' stroke='%23f5f3ef' stroke-width='3'/%3E%3Ctext x='32' y='40' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' fill='%23f5f3ef' letter-spacing='1'%3ETAB%3C/text%3E%3C/svg%3E"
+  />
+  <meta
+    name="description"
+    content="TAB | Take Away Bibliographies è un'associazione culturale e un progetto di ricerca editoriale dedicato alla creazione e condivisione di bibliografie collettive, fanzine e workshop."
+  />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand-link" href="#/" id="brand-link">
+      <span class="wordmark-tab">TAB</span>
+      <span class="wordmark-sub" id="brand-sub">Take Away Bibliographies</span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+      <a class="nav-link" href="#/" data-nav="home" id="nav-home">Home</a>
+      <a class="nav-link" href="#/about" data-nav="about" id="nav-about">About TAB</a>
+      <a class="nav-link" href="#/zines" data-nav="zines" id="nav-zines">ZINEs</a>
+      <a class="nav-link" href="#/zines-w" data-nav="zinesW" id="nav-zines-w">ZINEs w/</a>
+      <a class="nav-link" href="#/workshop" data-nav="workshop" id="nav-workshop">Workshop</a>
+      <a class="nav-link" href="#/projects" data-nav="projects" id="nav-projects">Progetti Curatoriali</a>
+    </nav>
+
+    <div class="header-controls">
+      <div class="lang-switch" role="group" aria-label="Lingua / Language">
+        <button type="button" class="lang-btn is-active" data-lang="it" id="lang-it" aria-pressed="true">ITA</button>
+        <button type="button" class="lang-btn" data-lang="en" id="lang-en" aria-pressed="false">ENG</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="main-nav" aria-expanded="false">
+        Menu
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div id="footer-location">Firenze, Italia · dal 2019</div>
+    <div class="footer-links">
+      <a href="mailto:takeawaybibliographies@gmail.com">takeawaybibliographies@gmail.com</a>
+      <a href="https://www.instagram.com/tab_zine/" target="_blank" rel="noopener">Instagram @tab_zine</a>
+      <a href="assets/files/TAB_manifesto.pdf" download target="_blank" rel="noopener">Manifesto PDF</a>
+    </div>
+  </footer>
+
+  <script src="data/content.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,952 @@
+/* ==========================================================================
+   TAB | Take Away Bibliographies — Bilingual Content Database (ITA / ENG)
+   Source: TAB PORTFOLIO_compressed (1).pptx (Nov 2026) + takeawaybibliographies.org
+   Rule: Proper names, project titles, and place names are kept verbatim.
+   ========================================================================== */
+
+window.TAB_DATA = {
+  ui: {
+    it: {
+      brandSub: "Take Away Bibliographies",
+      nav: {
+        home: "Home",
+        about: "About TAB",
+        zines: "ZINEs",
+        zinesW: "ZINEs w/",
+        workshop: "Workshop",
+        projects: "Progetti Curatoriali"
+      },
+      menuOpen: "Menu",
+      menuClose: "Chiudi",
+      homeHeadline: "Raccolta e condivisione di bibliografie per abbracciare e vivere collettivamente la complessità contemporanea.",
+      collageHint: "Trascina le immagini o clicca per aprire il progetto",
+      collageShuffle: "Mescola",
+      collageReset: "Riordina",
+      homeIndex: [
+        {
+          num: "01",
+          title: "About TAB",
+          route: "#/about",
+          desc: "Ricerca editoriale, metodo collettivo, team e documenti ufficiali."
+        },
+        {
+          num: "02",
+          title: "ZINEs",
+          route: "#/zines",
+          desc: "Ø EMPTY, 1 URGENT, 2 AUTHENTIC — sui colori e la carta delle fanzine fisiche."
+        },
+        {
+          num: "03",
+          title: "ZINEs w/",
+          route: "#/zines-w",
+          desc: "Otto co-edizioni editoriali realizzate con festival, archivi e artiste/i (2021–2026)."
+        },
+        {
+          num: "04",
+          title: "Workshop & Progetti",
+          route: "#/projects",
+          desc: "Laboratori editoriali collaborativi e progetti curatoriali in Italia (2019–2026)."
+        }
+      ],
+      backToList: "Torna all'elenco",
+      openProject: "Apri scheda",
+      downloadPdf: "Scarica PDF",
+      downloadManifesto: "Scarica TAB_manifesto.pdf",
+      contributorsLabel: "Contributor",
+      creditsLabel: "Crediti",
+      galleryLabel: "Documentazione visiva",
+      worksLabel: "Opere di",
+      textsLabel: "Testi di",
+      pdfPending: "Edizione cartacea / PDF in caricamento",
+      footerNewsletter: "takeawaybibliographies@gmail.com",
+      footerInstagram: "Instagram @tab_zine",
+      footerLocation: "Firenze, Italia · dal 2019",
+      processEyebrow: "Metodo — 4 fasi",
+      questionsTitle: "Ci interroghiamo",
+      teamTitle: "Team",
+      docsTitle: "Documenti e archivio",
+      zinesEyebrow: "Edizioni autopubblicate",
+      zinesIntroLead: "TAB_zine utilizza le fanzine, sia in formato digitale che cartaceo, come mezzo per creare e distribuire bibliografie a un pubblico casuale e per raggiungere spazi online e offline inaspettati.",
+      zinesIntroBody: "Ogni numero autoprodotto offre una bibliografia multidisciplinare realizzata da sei diversi contributor a partire da una parola universo.",
+      zinesSteps: [
+        "Selezione parole",
+        "Raccolta bibliografie",
+        "Editing",
+        "Pubblicazione"
+      ],
+      zinesWEyebrow: "Co-edizioni editoriali",
+      zinesWIntro: "TAB_zine co-idea e co-produce fanzine dedicate ad approfondire la comprensione da parte del pubblico di eventi artistici e culturali come festival e mostre a cura di organizzazioni, collettivi e artiste e artisti.",
+      workshopEyebrow: "Pratiche collettive",
+      workshopIntro: "Ogni fase della creazione di una fanzine TAB_zine può essere realizzata come una pratica collettiva. TAB_zine propone workshop, talk e performance legati a diverse pratiche di ricerca, adattandoli al numero delle e dei partecipanti e al pubblico specifico con cui lavora.",
+      projectsEyebrow: "Residenze, mostre e festival",
+      projectsIntro: "Progetti curatoriali e formati di ricerca non convenzionali sviluppati insieme ad archivi, musei, festival e circoli culturali tra il 2024 e il 2026."
+    },
+    en: {
+      brandSub: "Take Away Bibliographies",
+      nav: {
+        home: "Home",
+        about: "About TAB",
+        zines: "ZINEs",
+        zinesW: "ZINEs w/",
+        workshop: "Workshop",
+        projects: "Curatorial Projects"
+      },
+      menuOpen: "Menu",
+      menuClose: "Close",
+      homeHeadline: "Bibliographies collection and sharing to collectively embrace and enjoy contemporary complexity.",
+      collageHint: "Drag images to rearrange or click to open the project",
+      collageShuffle: "Shuffle",
+      collageReset: "Reset layout",
+      homeIndex: [
+        {
+          num: "01",
+          title: "About TAB",
+          route: "#/about",
+          desc: "Editorial research, collective method, team, and official documents."
+        },
+        {
+          num: "02",
+          title: "ZINEs",
+          route: "#/zines",
+          desc: "Ø EMPTY, 1 URGENT, 2 AUTHENTIC — rendered on the colors and paper of the physical zines."
+        },
+        {
+          num: "03",
+          title: "ZINEs w/",
+          route: "#/zines-w",
+          desc: "Eight co-produced editorial editions realized with festivals, archives, and artists (2021–2026)."
+        },
+        {
+          num: "04",
+          title: "Workshops & Projects",
+          route: "#/projects",
+          desc: "Collaborative publishing workshops and curatorial projects across Italy (2019–2026)."
+        }
+      ],
+      backToList: "Back to list",
+      openProject: "Open issue",
+      downloadPdf: "Download PDF",
+      downloadManifesto: "Download TAB_manifesto.pdf",
+      contributorsLabel: "Contributors",
+      creditsLabel: "Credits",
+      galleryLabel: "Visual documentation",
+      worksLabel: "Works by",
+      textsLabel: "Texts by",
+      pdfPending: "Print edition / PDF upload pending",
+      footerNewsletter: "takeawaybibliographies@gmail.com",
+      footerInstagram: "Instagram @tab_zine",
+      footerLocation: "Firenze, Italy · since 2019",
+      processEyebrow: "Method — 4 steps",
+      questionsTitle: "We interrogate",
+      teamTitle: "Team",
+      docsTitle: "Documents & archive",
+      zinesEyebrow: "Self-published editions",
+      zinesIntroLead: "TAB_zine uses fanzines, both in digital and paper formats, as a medium to create and distribute bibliographies to random audiences and reach unexpected online and offline spaces.",
+      zinesIntroBody: "Every self-published issue offers a multidisciplinary bibliography realized by six different contributors starting from a floating word.",
+      zinesSteps: [
+        "Word selection",
+        "Call for bibliographies",
+        "Editing",
+        "Publication"
+      ],
+      zinesWEyebrow: "Editorial co-editions",
+      zinesWIntro: "TAB_zine co-ideates and co-produces fanzines dedicated to deepening the public's understanding of artistic and cultural events such as festivals and exhibitions curated by organizations, collectives, and artists.",
+      workshopEyebrow: "Collective practices",
+      workshopIntro: "Every step leading to the creation of a TAB_zine fanzine can be carried out as a collective practice. TAB_zine proposes workshops, talks, and performances connected to different research practices, adapting them to the number of participants and the specific audience.",
+      projectsEyebrow: "Residencies, exhibitions & festivals",
+      projectsIntro: "Curatorial projects and unconventional research formats developed together with archives, museums, festivals, and cultural spaces between 2024 and 2026."
+    }
+  },
+
+  about: {
+    eyebrow: { it: "Chi siamo", en: "About TAB" },
+    title: "TAB | Take Away Bibliographies",
+    lead: {
+      it: "È un’associazione culturale e un progetto di ricerca dedicato alla creazione e condivisione di bibliografie multimediali e transdisciplinari collettive, attraverso la produzione di fanzine e la realizzazione di workshop e attività laboratoriali.",
+      en: "A cultural association and research project dedicated to the collaborative creation, collection, and sharing of collective multimedia and transdisciplinary bibliographies, through fanzine production, workshops, and laboratory activities."
+    },
+    paragraphs: {
+      it: [
+        "In questo contesto, la bibliografia viene intesa non come mera lista di fonti, bensì come dispositivo epistemologico per una produzione di conoscenza non lineare e corale, situata intenzionalmente al di fuori delle gerarchie accademiche tradizionali e svincolata dalle logiche di produttività performativa.",
+        "TAB_zine si propone di territorializzare pratiche intellettuali emancipate dalle dinamiche di potere istituzionalizzato, rivendicando per esse una specifica funzione sociale e pedagogica volta alla democratizzazione dei saperi."
+      ],
+      en: [
+        "In this context, bibliography is conceived not as a mere list of sources, but as an epistemological device for a non-linear and choral production of knowledge, intentionally situated outside traditional academic hierarchies and freed from the logics of performative productivity.",
+        "TAB_zine aims to territorialize intellectual practices emancipated from institutionalized power dynamics, claiming for them a specific social and pedagogical function directed toward the democratization of knowledge."
+      ]
+    },
+    questions: {
+      it: [
+        "Chi decide cosa possiamo o dobbiamo leggere?",
+        "Come possiamo rendere la lettura un’attività rivolta alla ricerca su noi stessi e sugli altri?",
+        "Come costruiscono le persone la propria bibliografia attorno a una parola, un tema, un concetto, un fenomeno?",
+        "Quando ci si sente soddisfatti delle fonti raccolte per avvicinarsi a una parola, un tema, un concetto, un fenomeno o a un’opinione su di esso?"
+      ],
+      en: [
+        "Who decides what we can or must read?",
+        "How can we make reading an activity directed to research on ourselves and others?",
+        "How do people build their own bibliography around a word, a topic, a concept, a phenomenon?",
+        "When do people feel satisfied with the sources collected to approach a word, a topic, a concept, a phenomenon or an opinion about it?"
+      ]
+    },
+    team: [
+      {
+        name: "Rita Duina",
+        role: { it: "Concept / founder", en: "Concept / founder" },
+        bio: {
+          it: "Professionista culturale e ricercatrice, esperta di co-design. Lavora come consulente di audience engagement per istituzioni dedicate alle arti contemporanee.",
+          en: "Cultural professional and researcher, co-design expert. Currently freelancing as audience engagement specialist for contemporary art institutions."
+        }
+      },
+      {
+        name: "Chiara Vacirca",
+        role: { it: "Concept / founder", en: "Concept / founder" },
+        bio: {
+          it: "Curatrice artistica, attivista e dottoranda in Scienze Umane e Sociali presso l’Università del Salento.",
+          en: "Artistic curator, activist and PhD candidate in Human and Social Sciences at the University of Salento."
+        }
+      },
+      {
+        name: "Azzurra Gasparo",
+        role: { it: "Curatela / comunicazione", en: "Curator / communication" },
+        bio: {
+          it: "Storica dell’arte e curatrice artistica con esperienza nel settore museale nell’ambito della mediazione ed educazione. Si occupa di valorizzazione del patrimonio storico e culturale.",
+          en: "Art historian and artistic curator with experience in the museum sector in mediation and education. Currently involved in the enhancement of historical and cultural heritage."
+        }
+      },
+      {
+        name: "Costanza Mirto",
+        role: { it: "Sviluppo web", en: "Website development" },
+        bio: {
+          it: "Laureata in marketing e comunicazione della moda con due master in Art Management e Art Curator. Applica competenze digitali al campo culturale.",
+          en: "Graduated in fashion marketing and communication with two masters in Art Management and Art Curating. Applies digital skills to the cultural field."
+        }
+      },
+      {
+        name: "CONCRēTiPO",
+        role: { it: "Grafica / stampa tipografica e Risograph", en: "Zine layout design / typographic & Risograph printing" },
+        bio: {
+          it: "Studio di progettazione grafica e stampa con sede a Firenze fondato da Giuseppe di Carlo e Linda Cuscito, dedicato a sperimentazione, editoria indipendente e stampa d’arte.",
+          en: "Graphic design and printing studio based in Firenze founded by Giuseppe di Carlo and Linda Cuscito, operating across editing techniques, prototyping, fine art printing, and publishing."
+        }
+      },
+      {
+        name: "Andrea Del Bono",
+        role: { it: "Editing e traduzione", en: "Editing and translation" },
+        bio: {
+          it: "PhD in Culture and Society (Western Sydney University). La sua ricerca si concentra su metodi di ricerca culturale, migrazione e place-making.",
+          en: "Obtained his PhD in Culture and Society (Western Sydney University). His research focuses on methods for cultural research, migration and place-making."
+        }
+      }
+    ],
+    files: [
+      {
+        label: { it: "TAB Manifesto (PDF)", en: "TAB Manifesto (PDF)" },
+        url: "assets/files/TAB_manifesto.pdf",
+        size: "107 KB"
+      }
+    ]
+  },
+
+  /* Self-published ZINEs — full tactile Risograph paper backgrounds */
+  zines: [
+    {
+      slug: "empty",
+      num: "Ø",
+      title: "EMPTY",
+      date: { it: "Settembre 2020", en: "September 2020" },
+      bgColor: "#d5a8b3",
+      texture: "assets/textures/paper-empty.webp",
+      cover: "assets/images/zine-0-empty-cover.webp",
+      gallery: ["assets/images/zine-0-empty-spread.webp", "assets/images/zines-overview.webp"],
+      pdf: {
+        url: "assets/files/EMPTY_Repository.pdf",
+        label: { it: "Scarica Ø EMPTY — Repository PDF", en: "Download Ø EMPTY — Repository PDF" },
+        size: "85 KB"
+      },
+      contributors: [
+        "Collettivo Epidemia",
+        "Sara Leghissa",
+        "Lemonot",
+        "Jean-Marc Lévy-Leblond",
+        "Radio Papesse",
+        "Filippo Tantillo"
+      ],
+      credits: {
+        it: "A cura di Rita Duina e Chiara Vacirca. Progetto grafico e stampa Risograph di CONCRēTiPO. Traduzione ed editing di Andrea Del Bono.",
+        en: "Curated by Rita Duina and Chiara Vacirca. Graphic design and Risograph print by CONCRēTiPO. Translation and editing by Andrea Del Bono."
+      },
+      description: {
+        it: "Numero zero autoprodotto da TAB | Take Away Bibliographies: sei prospettive multidisciplinari raccolte attorno alla parola-universo EMPTY.",
+        en: "Issue zero self-published by TAB | Take Away Bibliographies: six multidisciplinary perspectives gathered around the floating word EMPTY."
+      }
+    },
+    {
+      slug: "urgent",
+      num: "1",
+      title: "URGENT",
+      date: { it: "Luglio 2021", en: "July 2021" },
+      bgColor: "#ded97d",
+      texture: "assets/textures/paper-urgent.webp",
+      cover: "assets/images/zine-1-urgent-cover.webp",
+      gallery: ["assets/images/zine-1-urgent-spread.webp"],
+      pdf: {
+        url: "assets/files/URGENT_Clickable_TAB_ZINE.pdf",
+        label: { it: "Scarica 1 URGENT — Clickable PDF", en: "Download 1 URGENT — Clickable PDF" },
+        size: "3.5 MB"
+      },
+      contributors: [
+        "ABOUT A WORKER",
+        "Diletta Bellotti",
+        "Arianna Ciabattoni",
+        "Anna Magni",
+        "Nicole Moolhuijsen",
+        "Nora Zannoni"
+      ],
+      credits: {
+        it: "A cura di Rita Duina e Chiara Vacirca con la collaborazione di Azzurra Gasparo e Costanza Mirto. Progetto grafico e stampa Risograph di CONCRēTiPO. Traduzione ed editing di Andrea Del Bono.",
+        en: "Curated by Rita Duina and Chiara Vacirca with the collaboration of Azzurra Gasparo and Costanza Mirto. Graphic design and Risograph print by CONCRēTiPO. Translation and editing by Andrea Del Bono."
+      },
+      description: {
+        it: "Primo numero della collana autoprodotta di TAB_zine: sei bibliografie intrecciate attorno al concetto di URGENT, tra lavoro, cura, diritti e pratica artistica.",
+        en: "First numbered issue in TAB_zine’s self-published series: six bibliographies woven around the concept of URGENT, across labor, care, rights, and artistic practice."
+      }
+    },
+    {
+      slug: "authentic",
+      num: "2",
+      title: "AUTHENTIC",
+      date: { it: "Gennaio 2023", en: "January 2023" },
+      bgColor: "#c1cfb9",
+      texture: "assets/textures/paper-authentic.webp",
+      cover: "assets/images/zine-2-authentic-cover.webp",
+      gallery: [],
+      pdf: null,
+      contributors: [
+        "Cuicuocua",
+        "Fratelli De Serio",
+        "Annet Dekker",
+        "Grace Fainelli",
+        "Martina Motta",
+        "Tommaso Pandolfi"
+      ],
+      credits: {
+        it: "A cura di Rita Duina, Chiara Vacirca, Azzurra Gasparo e Costanza Mirto. Progetto grafico di Linda Cuscito, stampa Risograph di CONCRēTiPO. Traduzione ed editing di Andrea Del Bono.",
+        en: "Curated by Rita Duina, Chiara Vacirca, Azzurra Gasparo and Costanza Mirto. Graphic design by Linda Cuscito, Risograph print by CONCRēTiPO. Translation and editing by Andrea Del Bono."
+      },
+      description: {
+        it: "Secondo numero autoprodotto dedicato alla parola AUTHENTIC: archivi digitali, memorie collettive, contraffazioni e pratiche editoriali contemporanee.",
+        en: "Second self-published issue dedicated to the word AUTHENTIC: digital archives, collective memories, authenticity, and contemporary publishing practices."
+      }
+    }
+  ],
+
+  /* ZINEs w/ — Co-editions (with individual paper tint when opened) */
+  zinesW: [
+    {
+      slug: "le-parole-sono-importanti",
+      title: "LE PAROLE SONO IMPORTANTI",
+      date: { it: "Dicembre 2025 – Marzo 2026", en: "December 2025 – March 2026" },
+      place: "Circolo Arci Porta al Prato, Firenze",
+      bgColor: "#d4d0c4",
+      texture: "assets/textures/paper-lpsi.webp",
+      cover: "assets/images/zinesw-lpsi.webp",
+      gallery: ["assets/images/curatorial-lpsi.webp"],
+      pdf: {
+        url: "assets/files/LPSI_Le_Parole_Sono_Importanti.pdf",
+        label: { it: "Scarica LPSI (PDF)", en: "Download LPSI (PDF)" },
+        size: "4.6 MB"
+      },
+      contributors: [
+        "ASSOCIAZIONE — ARCHIVIO: Agnese Banti",
+        "RICREATIVA — RIVOLUZIONARIA: Guerrilla Spam",
+        "CULTURALE — CONVIVIALE: Andrea d’Amore",
+        "ITALIANA — IDENTITARIA: Lori Lako"
+      ],
+      credits: {
+        it: "Editing e curatela: TAB | Take Away Bibliographies. Progetto grafico: CONCRēTiPO.",
+        en: "Editing and curation: TAB | Take Away Bibliographies. Graphic design: CONCRēTiPO."
+      },
+      paragraphs: {
+        it: [
+          "La fanzine dedicata al progetto Le Parole Sono Importanti è un’opera collettiva che rilegge l’acronimo ARCI attraverso i linguaggi ed il lessico delle pratiche artistiche contemporanee, creando un cortocircuito semantico.",
+          "Le bibliografie qui raccolte e realizzate da quattro artisti e artiste a partire dai binomi di parole rintracciabili di seguito, sono state il punto di partenza per la realizzazione delle attività che si sono tenute tra febbraio e marzo 2026 al Circolo Arci Porta al Prato a Firenze."
+        ],
+        en: [
+          "The fanzine dedicated to the project Le Parole Sono Importanti is a collective work that re-reads the acronym ARCI through the languages and lexicon of contemporary artistic practices, creating a semantic short circuit.",
+          "The bibliographies gathered here and created by four artists around the word pairs below served as the starting point for the activities held between February and March 2026 at Circolo Arci Porta al Prato in Firenze."
+        ]
+      }
+    },
+    {
+      slug: "dialoghi-dal-sottosuolo",
+      title: "DIALOGHI DAL SOTTOSUOLO",
+      date: { it: "Agosto – Novembre 2025", en: "August – November 2025" },
+      place: "Video Sound Art / Pollinaria, Abruzzo",
+      bgColor: "#bab7b0",
+      texture: "assets/textures/paper-dialoghi.webp",
+      cover: "assets/images/zinesw-dialoghi-sottosuolo.webp",
+      gallery: ["assets/images/curatorial-dialoghi.webp"],
+      pdf: null,
+      contributors: [
+        "SCENDERE — Sofia Salvatori",
+        "FILTRARE — Adele Dipasquale",
+        "SGUSCIARE — Sofia Salvatori",
+        "BRUCIARE — Adele Dipasquale",
+        "ESPANDERSI — Francesca Colasante, Rita Duina (TAB_zine), Letizia Scarpello (Pollinaria), Adele Dipasquale, Sofia Salvatori"
+      ],
+      credits: {
+        it: "Editing e curatela: TAB | Take Away Bibliographies. Progetto grafico: CONCRēTiPO.",
+        en: "Editing and curation: TAB | Take Away Bibliographies. Graphic design: CONCRēTiPO."
+      },
+      paragraphs: {
+        it: [
+          "La fanzine Dialoghi dal sottosuolo nasce come restituzione dell’omonima Open Call ed esperienza di residenza promossa nell’ambito della XV edizione del festival Video Sound Art, intitolata \"Never Ground\".",
+          "Immaginata collaborativamente durante i giorni di residenza (tra il 7 e il 12 agosto 2025, negli spazi di Pollinaria, Abruzzo), la fanzine è l’esito di un percorso di esplorazione bibliografica rizomatica e collettiva a partire dalla ricerca e dalla pratica del progetto vincitore dell’Open Call Tuning for relationships. Pratiche di speleologia somatica di Sofia Salvatori.",
+          "Le fonti e le riflessioni qui raccolte mettono in profonda connessione l’esperienza della residenza con il tema portante del festival: il sottosuolo, inteso come luogo fisico e soglia simbolica, metafora delle voci sommerse dalle strutture del potere e luogo di metamorfosi."
+        ],
+        en: [
+          "The fanzine Dialoghi dal sottosuolo emerges as the outcome of the homonymous Open Call and residency promoted within the XV edition of the festival Video Sound Art, titled \"Never Ground\".",
+          "Imagined collaboratively during the residency (7–12 August 2025, at Pollinaria, Abruzzo), the fanzine is the result of a rhizomatic and collective bibliographic exploration starting from the winning project Tuning for relationships. Pratiche di speleologia somatica by Sofia Salvatori.",
+          "The sources and reflections collected here deeply connect the residency experience with the festival’s central theme: the underground as both a physical place and a symbolic threshold, a metaphor for voices submerged by power structures and a site of metamorphosis."
+        ]
+      }
+    },
+    {
+      slug: "uno-qualcuno-chicchessia-zine",
+      title: "UNO, QUALCUNO, CHICCHESIA. SULLE TRACCE DI A. MARESCALCHI",
+      date: { it: "Settembre 2025 – Gennaio 2026", en: "September 2025 – January 2026" },
+      place: "Archivio Andrea Marescalchi, Firenze",
+      bgColor: "#c9bcc0",
+      texture: "assets/textures/paper-uno-qualcuno.webp",
+      cover: "assets/images/zinesw-uno-qualcuno.webp",
+      gallery: ["assets/images/curatorial-uno-qualcuno.webp"],
+      pdf: null,
+      worksBy: ["Andrea Bobo Marescalchi", "Emanuele Caprioli"],
+      textsBy: [
+        "Andrea Bobo Marescalchi",
+        "Azzurra Gasparo",
+        "Barbara Cinelli",
+        "Emanuele Caprioli",
+        "Valeria D’Ambrosio con la collaborazione di Serena Bencini",
+        "Zita Marescalchi"
+      ],
+      credits: {
+        it: "Progetto grafico: Dania Menafra.",
+        en: "Graphic design: Dania Menafra."
+      },
+      paragraphs: {
+        it: [
+          "La fanzine è il risultato della prima fase dell’omonimo progetto. Immaginata a partire da una settimana di residenza presso l’Archivio Andrea Marescalchi (dal 29 settembre al 5 ottobre 2025), la pubblicazione raccoglie gli esiti dell’esplorazione fisica e digitale degli spazi guidata da TAB_zine.",
+          "Attraverso questa immersione, l’opera documenta le ispirazioni tratte dal mondo di Bobo Marescalchi e si affianca al percorso creativo che ha portato alla concezione di nuove opere, confluite poi nella mostra \"Acquilunio\" a cura di Valeria D’Ambrosio."
+        ],
+        en: [
+          "The fanzine is the outcome of the first phase of the homonymous project. Conceived from a one-week residency at Archivio Andrea Marescalchi (29 September – 5 October 2025), the publication gathers the results of the physical and digital exploration of the archive guided by TAB_zine.",
+          "Through this immersion, the work documents inspirations drawn from the world of Bobo Marescalchi and accompanies the creative path that led to new works later exhibited in \"Acquilunio\", curated by Valeria D’Ambrosio."
+        ]
+      }
+    },
+    {
+      slug: "fiumicina-ricette-solari",
+      title: "FIUMICINA. RICETTE SOLARI",
+      date: { it: "Agosto 2025", en: "August 2025" },
+      place: "Lungomare, Bolzano / Bellamonte",
+      bgColor: "#b4c0dc",
+      texture: "assets/textures/paper-fiumicina.webp",
+      cover: "assets/images/zinesw-fiumicina.webp",
+      gallery: ["assets/images/curatorial-ricette-solari.webp"],
+      pdf: null,
+      contributors: [
+        "Andrea d’Amore",
+        "Lungomare",
+        "Johanna Dehio, Mascha Fehse, Johanna Padge"
+      ],
+      credits: {
+        it: "Editing e curatela: TAB | Take Away Bibliographies. Progetto grafico e stampa: CONCRēTiPO.",
+        en: "Editing and curation: TAB | Take Away Bibliographies. Graphic design and print: CONCRēTiPO."
+      },
+      paragraphs: {
+        it: [
+          "La fanzine è il compimento dell’omonimo progetto Ricette Solari, ideato dall’artista Andrea d’Amore e da TAB_zine, vincitore dell’Open Call 2025 promossa da Lungomare Bozen per attivare la cucina solare Fiumicina.",
+          "Concepita come un \"ricettario solare\", la fanzine gioca sull’impossibilità di redigere ricette universalmente replicabili quando la capacità di cottura dipende dalle condizioni atmosferiche. Le preparazioni dei pasti, infatti, sono state l’esito variabile di fattori imprevedibili come la luce disponibile, il tempo trascorso insieme con i convitati e gli affetti che hanno animato le esperienze itineranti svoltesi tra Bellamonte e Bolzano nell’agosto 2025.",
+          "La fanzine con le sue selezioni bibliografiche ci invita a esplorare pratiche condivise di abitazione degli spazi pubblici, ribalta la prospettiva sull’idea di nutrimento e ci dà indicazioni per costruire una cucina solare da balcone."
+        ],
+        en: [
+          "The fanzine marks the culmination of the project Ricette Solari, conceived by artist Andrea d’Amore and TAB_zine, winner of the 2025 Open Call promoted by Lungomare Bozen to activate the solar kitchen Fiumicina.",
+          "Designed as a \"solar cookbook\", the fanzine plays on the impossibility of writing universally replicable recipes when cooking capacity depends on atmospheric conditions. Each meal was the variable outcome of unpredictable factors: available sunlight, time shared with guests, and the relationships shaping the itinerant encounters between Bellamonte and Bolzano in August 2025.",
+          "Through its bibliographic selections, the fanzine invites us to explore shared practices of inhabiting public space, reframes the idea of nourishment, and provides instructions to build a balcony solar cooker."
+        ]
+      }
+    },
+    {
+      slug: "bibliografie-esoeditoriali",
+      title: "Bibliografie per un’osservazione caleidoscopica di oggetti e progetti (eso)editoriali",
+      date: { it: "Novembre – Dicembre 2024", en: "November – December 2024" },
+      place: "Archivio Luciano Caruso, Firenze",
+      bgColor: "#c8c1b6",
+      texture: "assets/textures/paper-esoeditoriali.webp",
+      cover: "assets/images/zinesw-esoeditoriali.webp",
+      gallery: [],
+      pdf: null,
+      contributors: [
+        "Francesco Ciaponi",
+        "Noemi Biasetton",
+        "Lisa Andreani",
+        "Silvia Bignami",
+        "Paolo Parisi"
+      ],
+      credits: {
+        it: "Editing e curatela: TAB | Take Away Bibliographies. Progetto grafico e stampa: CONCRēTiPO.",
+        en: "Editing and curation: TAB | Take Away Bibliographies. Graphic design and print: CONCRēTiPO."
+      },
+      paragraphs: {
+        it: [
+          "Questa fanzine è dedicata alla raccolta delle bibliografie che hanno ispirato le lezioni che una serie di artiste e artisti, ricercatrici e ricercatori, designer e curatrici e curatori hanno ideato per le e i partecipanti delle due edizioni di Abitare l’archivio/Residenza con l’obiettivo di esplorare da diverse prospettive disciplinari i temi, le pratiche e i desideri della produzione artistica e editoriale indipendente, sia nelle sue radici storiche che negli esempi contemporanei."
+        ],
+        en: [
+          "This fanzine gathers the bibliographies that inspired the lectures devised by artists, researchers, designers, and curators for the participants of the two editions of Abitare l’archivio/Residenza, exploring from multiple disciplinary perspectives the themes, practices, and desires of independent artistic and editorial production, across both historical roots and contemporary examples."
+        ]
+      }
+    },
+    {
+      slug: "mi-archivio-da-sola-o",
+      title: "MI ARCHIVIO DA SOLA-O",
+      date: { it: "Novembre – Dicembre 2024", en: "November – December 2024" },
+      place: "Archivio Luciano Caruso, Firenze",
+      bgColor: "#d3c5be",
+      texture: "assets/textures/paper-mi-archivio.webp",
+      cover: "assets/images/zinesw-mi-archivio.webp",
+      gallery: ["assets/images/curatorial-abitare-3.webp"],
+      pdf: null,
+      contributors: [
+        "Paula Aguilera",
+        "Elena Barison",
+        "Lisa Andreani",
+        "Alice Jankovic",
+        "Marta Savignano"
+      ],
+      credits: {
+        it: "Contributor, editing e curatela: partecipanti della II edizione. Progetto grafico e stampa: CONCRēTiPO.",
+        en: "Contributors, editing, and curation: participants of the 2nd edition. Graphic design and print: CONCRēTiPO."
+      },
+      paragraphs: {
+        it: [
+          "La fanzine Mi archivio da sola-o è il risultato collettivo delle quattro partecipanti della seconda edizione di Abitare l’Archivio/Residenza, a cura dell’Archivio Luciano Caruso e di TAB_zine. Ispirata all’approccio creativo di Caruso, l’opera si appropria della pratica del collage per decontestualizzare e risemantizzare materiali eterogenei, mettendo in discussione il linguaggio e le sue regole grammaticali.",
+          "La fanzine si trasforma così in un vero e proprio \"archivio-oggetto\" tridimensionale e multilingue in cui chi osserva, interagendo fisicamente con la carta, decostruisce i tradizionali schemi di lettura lineari per rivendicare prospettive soggettive e alternative."
+        ],
+        en: [
+          "The fanzine Mi archivio da sola-o is the collective outcome of the four participants in the second edition of Abitare l’Archivio/Residenza, curated by Archivio Luciano Caruso and TAB_zine. Inspired by Caruso’s creative approach, the work appropriates collage to decontextualize and re-semanticize heterogeneous materials, questioning language and its grammatical rules.",
+          "The fanzine thus transforms into a three-dimensional, multilingual \"archive-object\" in which the reader, physically interacting with the paper, deconstructs linear reading patterns to claim subjective and alternative perspectives."
+        ]
+      }
+    },
+    {
+      slug: "la-sciarpa-di-luciano-caruso",
+      title: "LA SCIARPA DI LUCIANO CARUSO",
+      date: { it: "Febbraio – Maggio 2024", en: "February – May 2024" },
+      place: "Archivio Luciano Caruso, Firenze",
+      bgColor: "#c0c6cc",
+      texture: "assets/textures/paper-sciarpa.webp",
+      cover: "assets/images/zinesw-sciarpa-caruso.webp",
+      gallery: ["assets/images/curatorial-abitare-2.webp"],
+      pdf: null,
+      contributors: [
+        "Marta Distefano",
+        "Riccardo Martellato",
+        "Laura Rositani",
+        "Camilla Zennaro"
+      ],
+      credits: {
+        it: "Contributor, editing e curatela: partecipanti della I edizione. Progetto grafico e stampa: CONCRēTiPO.",
+        en: "Contributors, editing, and curation: participants of the 1st edition. Graphic design and print: CONCRēTiPO."
+      },
+      paragraphs: {
+        it: [
+          "La fanzine è il risultato collettivo delle e dei partecipanti della prima edizione di Abitare l’Archivio/Residenza, a cura dell’Archivio Luciano Caruso e di TAB_zine.",
+          "Concepita come \"una pagina, un gioco, un archivio collettivo\", l’opera editoriale si ispira alla visione dell’artista per cui ogni sua creazione si può considerare come la pagina di una narrazione che prosegue in un libro infinito, una \"sciarpa\" intessuta di continue sperimentazioni verbo-visive. Il lavoro, infatti, non si limita a osservare, ma agisce aggiungendo la pagina numero 85 alla storica pubblicazione Iuvenilia Loeti (1969), inserendo un nuovo tassello soggettivo per abitare l’archivio e l’esperienza figurata di Caruso.",
+          "Partendo dall’idea di archivio come lavoro collettivo, la fanzine ci invita ad appropriarci delle suggestioni raccolte e suggerisce la possibilità di ridisegnare, attraverso linguaggi estremamente personali, un nuovo territorio."
+        ],
+        en: [
+          "The fanzine is the collective result of the participants in the first edition of Abitare l’Archivio/Residenza, curated by Archivio Luciano Caruso and TAB_zine.",
+          "Conceived as \"a page, a game, a collective archive\", the publication draws on the artist’s vision of each creation as a page in an ongoing narrative within an infinite book — a \"scarf\" woven from continuous verbo-visual experimentation. Rather than merely observing, the work intervenes by adding page number 85 to the historic publication Iuvenilia Loeti (1969).",
+          "Starting from the idea of the archive as collective labor, the fanzine invites us to appropriate the collected suggestions and redraw a new territory through deeply personal languages."
+        ]
+      }
+    },
+    {
+      slug: "cleptocrazia",
+      title: "CLEPTOCRAZIA",
+      date: { it: "Settembre 2021", en: "September 2021" },
+      place: "Villa Romana, Firenze",
+      bgColor: "#c5bdab",
+      texture: "assets/textures/paper-cleptocrazia.webp",
+      cover: "assets/images/zinesw-cleptocrazia-1.webp",
+      gallery: ["assets/images/zinesw-cleptocrazia-2.webp"],
+      pdf: {
+        url: "assets/files/Cleptocrazia_Climate_Change.pdf",
+        label: { it: "Scarica Climate Change (13.09.2021, PDF)", en: "Download Climate Change (13.09.2021, PDF)" },
+        size: "3.1 MB"
+      },
+      contributors: [
+        "Climate Change — Antonello Pasini, Armin Linke",
+        "Degrowth — Riccardo Mastini, Beate Geissler & Oliver Sann",
+        "Radioactivity — Andrea Bonisoli Alquati, Angela Melitopoulos",
+        "Extractivism — Chiara Boschi, Oliver Ressler",
+        "Ocean Exploitation — Ferdinando Boero, Michelle Marie Letelier",
+        "Epidemics and Pandemics — Ilaria Dorigatti, Jasmijn Visser"
+      ],
+      credits: {
+        it: "Editing e curatela fanzine: TAB | Take Away Bibliographies. Progetto grafico: CONCRēTiPO.",
+        en: "Fanzine editing and curation: TAB | Take Away Bibliographies. Graphic design: CONCRēTiPO."
+      },
+      paragraphs: {
+        it: [
+          "Concepito come strumento di approfondimento e prodotto editoriale di divulgazione destinato a perdurare oltre la fine dell’evento, TAB_zine ha realizzato sei fanzine raccolte in un cofanetto, una per ogni giorno del festival Cleptocrazia, Villa Romana (Firenze, 2021).",
+          "Cleptocrazia è un festival di arte e scienza curato da Valeria D’Ambrosio che si propone di approfondire e diffondere la conoscenza sulle radici dell’attuale crisi ambientale, causata da una forma di gestione del pianeta di stampo capitalista, patriarcale e colonialista.",
+          "Le fanzine, in formato cartaceo e digitale, sono il risultato della collaborazione tra Cleptocrazia e TAB_zine per raccogliere e raccontare le bibliografie multimediali concepite dalle artiste e dagli artisti e dalle scienziate e dagli scienziati coinvolti nel festival."
+        ],
+        en: [
+          "Conceived as an in-depth tool and dissemination editorial output lasting beyond the end of the event, TAB_zine designed six fanzines collected in a folder — one for each day of the festival Cleptocrazia, Villa Romana (Firenze, 2021).",
+          "Cleptocrazia is an art and science festival curated by Valeria D’Ambrosio aiming to deepen and disseminate knowledge on the roots of the current environmental crisis caused by capitalist, patriarchal, and colonialist management of the planet.",
+          "The fanzines, in print and digital formats, stem from the collaboration between Cleptocrazia and TAB_zine to share multimedia bibliographic sources identified by the participating artists and scientists."
+        ]
+      }
+    }
+  ],
+
+  workshops: [
+    {
+      slug: "macelli-freschi",
+      category: { it: "Laboratori editoriali collaborativi", en: "Collaborative publishing workshops" },
+      title: "Macelli Freschi Fanzine Publishing",
+      date: { it: "Giugno 2023", en: "June 2023" },
+      place: "Macelli Freschi, Prato",
+      cover: "assets/images/workshop-macelli-1.webp",
+      gallery: ["assets/images/workshop-macelli-2.webp"],
+      pdf: {
+        url: "assets/files/TAB_Macelli_Freschi_ED.pdf",
+        label: { it: "Scarica Macelli Freschi (PDF)", en: "Download Macelli Freschi (PDF)" },
+        size: "1.3 MB"
+      },
+      credits: {
+        it: "A cura di Lissia Dinoia, Giorgia Giovi, Elisa Vannucci. Facilitato da Codesign Toscana, Criticity, TAB | Take Away Bibliographies. Graphic design: Emma Zerial.",
+        en: "Curated by Lissia Dinoia, Giorgia Giovi, Elisa Vannucci. Facilitated by Codesign Toscana, Criticity, TAB | Take Away Bibliographies. Graphic design: Emma Zerial."
+      },
+      paragraphs: {
+        it: [
+          "Poiché Macelli Freschi è stato concepito come un festival per la rigenerazione dell’ex distretto dell’imballaggio delle carni di Prato, le e i partecipanti hanno creato una zine che riflette sulla dicotomia città esclusiva / riappropriazione."
+        ],
+        en: [
+          "As Macelli Freschi was conceived as a festival for the regeneration of Prato’s former meatpacking district, participants created a zine reflecting on the dichotomy between exclusive city and reappropriation."
+        ]
+      }
+    },
+    {
+      slug: "research-camping",
+      category: { it: "Laboratori editoriali collaborativi", en: "Collaborative publishing workshops" },
+      title: "Research Camping / Bodies en plein air",
+      date: { it: "Giugno 2023", en: "June 2023" },
+      place: "Lavanderia a Vapore, Collegno (Torino)",
+      cover: "assets/images/workshop-research-camping.webp",
+      gallery: [],
+      pdf: null,
+      credits: {
+        it: "A cura di Daria Greco, Ambra Pittoni, Teodora Grano. Facilitato da TAB | Take Away Bibliographies. Graphic design: Linda Cuscito.",
+        en: "Curated by Daria Greco, Ambra Pittoni, Teodora Grano. Facilitated by TAB | Take Away Bibliographies. Graphic design: Linda Cuscito."
+      },
+      paragraphs: {
+        it: [
+          "Dal 7 al 10 giugno 2023 TAB_zine ha partecipato al RESEARCH CAMPING 2023 / Bodies en plein air, progetto a cura di Workspace Ricerca X e Lavanderia a Vapore.",
+          "Durante il workshop, insieme alle partecipanti e ai partecipanti è stata creata una bibliografia collettiva per esplorare la parola-universo nutrimento. La pratica di condivisione è partita dalla domanda: Cosa ci nutre? Cosa nutriamo?"
+        ],
+        en: [
+          "From 7 to 10 June 2023, TAB_zine took part in RESEARCH CAMPING 2023 / Bodies en plein air, curated by Workspace Ricerca X and Lavanderia a Vapore.",
+          "During the workshop, a collective bibliography was created with participants to explore the floating word nourishment, starting from the question: What nourishes us? What do we nourish?"
+        ]
+      }
+    },
+    {
+      slug: "abitare-archivio-stupor",
+      category: { it: "Workshop", en: "Workshop" },
+      title: "Abitare l’archivio / Stupor",
+      date: { it: "Novembre – Dicembre 2021", en: "November – December 2021" },
+      place: "Archivio Luciano Caruso, Firenze",
+      cover: "assets/images/workshop-stupor.webp",
+      gallery: [],
+      pdf: null,
+      credits: {
+        it: "In collaborazione tra Archivio Luciano Caruso e TAB_zine.",
+        en: "Collaboration between Archivio Luciano Caruso and TAB_zine."
+      },
+      paragraphs: {
+        it: [
+          "Abitare l’archivio è un progetto nato dalla collaborazione tra l’Archivio Luciano Caruso e TAB_zine. Le due realtà hanno sperimentato e prototipato tre laboratori di ricerca non convenzionali, basati su un’interazione interpretativa con il patrimonio dell’archivio nelle sue dimensioni fisiche e digitali.",
+          "I laboratori sono stati ispirati dal Continuum n.4 / 1970 Stupidità di Luciano Caruso, e in particolare dall’etimologia della parola stupidità: il verbo stupēre — che indica una condizione di meraviglia indotta e un’emozione positiva derivante da uno stordimento iniziale, in grado di aprire la strada all’acquisizione della conoscenza."
+        ],
+        en: [
+          "Abitare l’archivio is a collaboration between Archivio Luciano Caruso and TAB_zine that prototyped three unconventional research workshops based on an interpretative interaction with the archive’s physical and digital heritage.",
+          "The workshops took inspiration from Luciano Caruso’s Continuum n.4 / 1970 Stupidità, and specifically the etymology of the verb stupēre — indicating a state of induced wonder and positive astonishment opening the path to knowledge."
+        ]
+      }
+    },
+    {
+      slug: "facilities",
+      category: { it: "Workshop", en: "Workshop" },
+      title: "FACILITIES, Pratiche di co-(de)costruzione del mondo",
+      date: { it: "Luglio 2020", en: "July 2020" },
+      place: "Villa Romana, Firenze",
+      cover: "assets/images/workshop-facilities.webp",
+      gallery: [],
+      pdf: null,
+      credits: {
+        it: "Organizzato da TAB_zine e Codesign Toscana presso la Scuola Popolare per Villa Romana.",
+        en: "Organized by TAB_zine and Codesign Toscana at Scuola Popolare for Villa Romana."
+      },
+      paragraphs: {
+        it: [
+          "Le facilities sono assemblaggi socio-materiali non problematizzati che compongono la spina dorsale della nostra interazione con il mondo. Alle partecipanti e ai partecipanti al workshop che TAB_zine e Codesign Toscana hanno organizzato presso la Scuola Popolare per Villa Romana è stato chiesto di guardarle come simboli di ciò che appare come \"già dato\", mentre le loro componenti, i processi che le mantengono in vita, la manodopera e il lavoro culturale che le sostengono rimangono invisibili.",
+          "Attraverso un approccio performativo radicato in una sensibilità relazionale e post-umanista, ci si è confrontati con la complessità delle interazioni che risiedono al centro del nostro mondo, riuscendo a dare vita a queste stesse facilities."
+        ],
+        en: [
+          "Facilities are unproblematized socio-material assemblages forming the backbone of our interaction with the world. Participants in the workshop organized by TAB_zine and Codesign Toscana at Scuola Popolare for Villa Romana were asked to look at them as symbols of what appears \"already given\", while their components, sustaining processes, and cultural labor remain invisible.",
+          "Through a performative approach rooted in a relational and post-humanist sensibility, the workshop engaged with the complexity of the interactions at the core of our world."
+        ]
+      }
+    },
+    {
+      slug: "cosho-in-tasca",
+      category: { it: "Workshop", en: "Workshop" },
+      title: "COS’HO IN TASCA",
+      date: { it: "Maggio 2019", en: "May 2019" },
+      place: "Archivio Primo Moroni, C.S.O.A. COX18, Milano",
+      cover: "assets/images/workshop-cosho-in-tasca.webp",
+      gallery: [],
+      pdf: null,
+      credits: {
+        it: "Per Nobody’s Indiscipline 2019.",
+        en: "For Nobody’s Indiscipline 2019."
+      },
+      paragraphs: {
+        it: [
+          "Nel terzo giorno del Nobody’s Indiscipline 2019, presso il C.S.O.A. COX18, TAB_zine ha proposto una pratica all’Archivio Primo Moroni, ospitato negli spazi del centro sociale. Tutte le partecipanti e i partecipanti hanno cercato di trovare delle \"risposte\" a una domanda specifica ricevuta da TAB_zine esplorando gli spazi e le risorse dell’Archivio, scegliendo e prendendo appunti sulla strategia utilizzata nella propria ricerca.",
+          "Nobody’s Indiscipline, l’edizione italiana del progetto belga Nobody’s Business, è una piattaforma di ricerca aperta ad artiste e artisti, studiose e studiosi, curatrici e curatori, e organizzatrici e organizzatori locali e internazionali, per lo scambio di pratiche nel campo delle arti performative."
+        ],
+        en: [
+          "On the third day of Nobody’s Indiscipline 2019 at C.S.O.A. COX18, TAB_zine proposed a practice inside Archivio Primo Moroni. Participants searched for \"answers\" to a specific question received from TAB_zine by exploring the archive’s spaces and resources while documenting their own research strategies.",
+          "Nobody’s Indiscipline, the Italian edition of the Belgian project Nobody’s Business, is an open research platform for artists, scholars, curators, and organizers to exchange practices in the performing arts."
+        ]
+      }
+    }
+  ],
+
+  projects: [
+    {
+      slug: "le-parole-sono-importanti-progetto",
+      title: "LE PAROLE SONO IMPORTANTI",
+      date: { it: "Febbraio – Marzo 2026", en: "February – March 2026" },
+      place: "Circolo Arci Porta al Prato, Firenze",
+      cover: "assets/images/curatorial-lpsi.webp",
+      gallery: ["assets/images/zinesw-lpsi.webp"],
+      pdf: {
+        url: "assets/files/LPSI_Le_Parole_Sono_Importanti.pdf",
+        label: { it: "Scarica la fanzine LPSI (PDF)", en: "Download LPSI fanzine (PDF)" },
+        size: "4.6 MB"
+      },
+      paragraphs: {
+        it: [
+          "Il progetto a cura di TAB_zine in sinergia con il Circolo Arci Porta al Prato ha visto al centro un \"cortocircuito\" semantico: lo storico acronimo ARCI (Associazione, Ricreativa, Culturale, Italiana) si specchia in quattro parole familiari alle pratiche artistiche contemporanee (Archivio, Rivoluzionaria, Conviviale, Identitaria).",
+          "Non si tratta di un semplice gioco linguistico, ma di uno strumento politico e poetico per rileggere il presente, costruire conoscenza condivisa e restituirla alla dimensione sociale del Circolo.",
+          "Quattro artisti contemporanei — Agnese Banti, Guerrilla Spam, Andrea d’Amore e Lori Lako — sono stati invitati a \"esplodere\" i valori ARCI attraverso le loro ricerche e pratiche artistiche. Ogni appuntamento è stato arricchito dalla presentazione di una fanzine inedita — con progetto grafico di CONCRēTiPO — che raccoglie la bibliografia costruita da ciascun artista attorno al proprio dittico."
+        ],
+        en: [
+          "Curated by TAB_zine in synergy with Circolo Arci Porta al Prato, the project centers on a semantic \"short circuit\": the historic acronym ARCI (Associazione, Ricreativa, Culturale, Italiana) is mirrored in four words familiar to contemporary artistic practices (Archivio, Rivoluzionaria, Conviviale, Identitaria).",
+          "Rather than a mere wordplay, it serves as a political and poetic tool to re-read the present, build shared knowledge, and return it to the social dimension of the Circolo.",
+          "Four contemporary artists — Agnese Banti, Guerrilla Spam, Andrea d’Amore, and Lori Lako — were invited to expand ARCI’s values through their practices. Each encounter presented a new fanzine designed by CONCRēTiPO collecting each artist’s bibliography."
+        ]
+      }
+    },
+    {
+      slug: "uno-qualcuno-chicchessia",
+      title: "UNO, QUALCUNO, CHICCHESIA",
+      date: { it: "Settembre 2025 – Gennaio 2026", en: "September 2025 – January 2026" },
+      place: "Archivio Andrea Marescalchi / Museo Sant’Orsola, Firenze",
+      cover: "assets/images/curatorial-uno-qualcuno.webp",
+      gallery: ["assets/images/zinesw-uno-qualcuno.webp"],
+      pdf: null,
+      paragraphs: {
+        it: [
+          "Uno, qualcuno, chicchessia: sulle tracce di Andrea Marescalchi è un progetto a cura di Valeria D’Ambrosio e TAB | Take Away Bibliographies.",
+          "Il progetto nasce dalla volontà condivisa di esplorare nuove modalità di fruizione dell’arte contemporanea, favorendo il dialogo tra diverse forme di ricerca e produzione. La prima fase ha visto la collaborazione di Emanuele Caprioli, artista visivo che esplora le manifestazioni naturali a partire da elementi essenziali e arcaici.",
+          "Durante una settimana di residenza presso l’Archivio Andrea Marescalchi (29 settembre – 5 ottobre 2025), TAB_zine ha guidato l’esplorazione dello spazio fisico e digitale dell’archivio. Questo intenso percorso ha dato vita alla mostra \"Acquilunio\", la prima personale di Emanuele Caprioli, curata da Valeria D’Ambrosio e ospitata al Museo Sant’Orsola tra dicembre 2025 e gennaio 2026."
+        ],
+        en: [
+          "Uno, qualcuno, chicchessia: sulle tracce di Andrea Marescalchi is a project curated by Valeria D’Ambrosio and TAB | Take Away Bibliographies.",
+          "Born from a shared desire to explore new ways of experiencing contemporary art, the first phase involved visual artist Emanuele Caprioli. During a one-week residency at Archivio Andrea Marescalchi (29 September – 5 October 2025), TAB_zine guided the physical and digital exploration of the archive.",
+          "This process culminated in \"Acquilunio\", Emanuele Caprioli’s first solo exhibition, curated by Valeria D’Ambrosio and hosted at Museo Sant’Orsola between December 2025 and January 2026."
+        ]
+      }
+    },
+    {
+      slug: "ricette-solari",
+      title: "RICETTE SOLARI. Quattro esperienze conviviali tra la Val di Fiemme e Bolzano",
+      date: { it: "Agosto 2025", en: "August 2025" },
+      place: "Val di Fiemme / Bellamonte / Bolzano",
+      cover: "assets/images/curatorial-ricette-solari.webp",
+      gallery: ["assets/images/zinesw-fiumicina.webp"],
+      pdf: null,
+      paragraphs: {
+        it: [
+          "L’artista e cuoco Andrea d’Amore, insieme a TAB_zine, ha dato vita a una serie di convivi itineranti attorno alla cucina solare Fiumicina. Gli incontri si sono svolti il 16 agosto a Bellamonte e dal 19 al 22 agosto a Bolzano.",
+          "Ricette Solari è un progetto nato per riflettere sull’impossibilità di redigere ricette universalmente replicabili. Le preparazioni non erano semplici istruzioni tecniche, ma l’esito variabile di fattori imprevedibili: la luce disponibile, le condizioni climatiche, il tempo trascorso insieme, i gesti e gli affetti che hanno animato ogni singolo incontro. Il progetto ha permesso di esplorare nuove forme di convivenza e relazione con il paesaggio tra la dimensione urbana di Bolzano e quella montana di Bellamonte."
+        ],
+        en: [
+          "Artist and cook Andrea d’Amore, together with TAB_zine, created a series of itinerant convivial gatherings around the solar kitchen Fiumicina, held on 16 August in Bellamonte and 19–22 August in Bolzano.",
+          "Ricette Solari reflects on the impossibility of writing universally replicable recipes: each dish was the variable outcome of sunlight, climate, shared time, gestures, and relationships, exploring new forms of coexistence between the urban landscape of Bolzano and the mountain context of Bellamonte."
+        ]
+      }
+    },
+    {
+      slug: "dialoghi-dal-sottosuolo-progetto",
+      title: "DIALOGHI DAL SOTTOSUOLO",
+      date: { it: "Agosto 2025", en: "August 2025" },
+      place: "Pollinaria, Abruzzo — Video Sound Art",
+      cover: "assets/images/curatorial-dialoghi.webp",
+      gallery: ["assets/images/zinesw-dialoghi-sottosuolo.webp"],
+      pdf: null,
+      paragraphs: {
+        it: [
+          "Dialoghi dal Sottosuolo è il titolo dell’Open Call e residenza della XV edizione del festival Video Sound Art (intitolato per il 2025 \"Never Ground\"), a cura di Francesca Colasante in collaborazione con Pollinaria e TAB_zine.",
+          "Nel corso della residenza (7–12 agosto 2025, Pollinaria, Abruzzo), il progetto vincitore — Tuning for relationships. Pratiche di speleologia somatica di Sofia Salvatori — ha connesso artiste e artisti, studiose e studiosi che condividono un approccio alla conoscenza transdisciplinare ed esperienziale."
+        ],
+        en: [
+          "Dialoghi dal Sottosuolo is the Open Call and residency of the XV edition of the festival Video Sound Art (2025 title: \"Never Ground\"), curated by Francesca Colasante in collaboration with Pollinaria and TAB_zine.",
+          "During the residency (7–12 August 2025, Pollinaria, Abruzzo), the winning project — Tuning for relationships. Pratiche di speleologia somatica by Sofia Salvatori — connected artists and scholars sharing a transdisciplinary and experiential approach to knowledge."
+        ]
+      }
+    },
+    {
+      slug: "abitare-archivio-residenza",
+      title: "ABITARE L’ARCHIVIO / RESIDENZA (I–II edizione)",
+      date: { it: "Aprile – Dicembre 2024", en: "April – December 2024" },
+      place: "Archivio Luciano Caruso, Firenze",
+      cover: "assets/images/curatorial-abitare-1.webp",
+      gallery: [
+        "assets/images/curatorial-abitare-2.webp",
+        "assets/images/curatorial-abitare-3.webp"
+      ],
+      pdf: null,
+      participants: {
+        it: [
+          "I edizione (Aprile–Maggio 2024 — La Sciarpa di Luciano Caruso): Marta Distefano (Artista), Riccardo Martellato (Designer), Laura Rositani (Curatrice), Camilla Zennaro (Ricercatrice).",
+          "II edizione (Novembre–Dicembre 2024 — Mi archivio da sola-o): Alice Jankovic (Artista), Marta Savignano (Designer), Paula Aguilera (Curatrice), Elena Barison (Ricercatrice)."
+        ],
+        en: [
+          "1st edition (April–May 2024 — La Sciarpa di Luciano Caruso): Marta Distefano (Artist), Riccardo Martellato (Designer), Laura Rositani (Curator), Camilla Zennaro (Researcher).",
+          "2nd edition (November–December 2024 — Mi archivio da sola-o): Alice Jankovic (Artist), Marta Savignano (Designer), Paula Aguilera (Curator), Elena Barison (Researcher)."
+        ]
+      },
+      paragraphs: {
+        it: [
+          "Nell’ambito del progetto Abitare l’archivio, l’Archivio Luciano Caruso e TAB_zine hanno curato due edizioni di una residenza per giovani artiste e artisti, designer, curatrici e curatori, e ricercatrici e ricercatori dedicata alla produzione artistica editoriale.",
+          "Con un ricco programma di attività — dall’esplorazione del patrimonio legato alla poesia visiva di Luciano Caruso e al suo nucleo di manufatti editoriali, alla visita ad altri archivi e centri di documentazione, fino a una serie di incontri con professioniste e professionisti dell’editoria indipendente — le e i partecipanti selezionati tramite open call hanno lavorato in gruppo per realizzare un’opera d’arte collettiva sotto forma di fanzine."
+        ],
+        en: [
+          "Within the project Abitare l’archivio, Archivio Luciano Caruso and TAB_zine curated two editions of a residency for young artists, designers, curators, and researchers dedicated to editorial art production.",
+          "Through archival exploration of Luciano Caruso’s visual poetry, visits to independent documentation centers, and talks with publishing professionals, open-call participants worked collectively to produce an artist’s fanzine."
+        ]
+      }
+    }
+  ],
+
+  /* Home page dynamic draggable collage items (coordinates in % of canvas) */
+  collage: [
+    {
+      id: "c-empty",
+      title: "Ø EMPTY",
+      year: "2020",
+      img: "assets/images/zine-0-empty-cover.webp",
+      route: "#/zines/empty",
+      x: 4, y: 8, w: 22, r: -4, z: 3
+    },
+    {
+      id: "c-urgent",
+      title: "1 URGENT",
+      year: "2021",
+      img: "assets/images/zine-1-urgent-cover.webp",
+      route: "#/zines/urgent",
+      x: 24, y: 3, w: 20, r: 2.5, z: 5
+    },
+    {
+      id: "c-authentic",
+      title: "2 AUTHENTIC",
+      year: "2023",
+      img: "assets/images/zine-2-authentic-cover.webp",
+      route: "#/zines/authentic",
+      x: 44, y: 12, w: 21, r: -2, z: 4
+    },
+    {
+      id: "c-lpsi",
+      title: "LE PAROLE SONO IMPORTANTI",
+      year: "2026",
+      img: "assets/images/zinesw-lpsi.webp",
+      route: "#/zines-w/le-parole-sono-importanti",
+      x: 68, y: 5, w: 26, r: 3, z: 6
+    },
+    {
+      id: "c-ricette",
+      title: "RICETTE SOLARI",
+      year: "2025",
+      img: "assets/images/curatorial-ricette-solari.webp",
+      route: "#/projects/ricette-solari",
+      x: 11, y: 46, w: 23, r: 3.5, z: 7
+    },
+    {
+      id: "c-dialoghi",
+      title: "DIALOGHI DAL SOTTOSUOLO",
+      year: "2025",
+      img: "assets/images/zinesw-dialoghi-sottosuolo.webp",
+      route: "#/zines-w/dialoghi-dal-sottosuolo",
+      x: 34, y: 50, w: 22, r: -3, z: 2
+    },
+    {
+      id: "c-uno",
+      title: "UNO, QUALCUNO, CHICCHESIA",
+      year: "2025",
+      img: "assets/images/zinesw-uno-qualcuno.webp",
+      route: "#/zines-w/uno-qualcuno-chicchessia-zine",
+      x: 56, y: 44, w: 20, r: 1.5, z: 8
+    },
+    {
+      id: "c-clepto",
+      title: "CLEPTOCRAZIA",
+      year: "2021",
+      img: "assets/images/zinesw-cleptocrazia-1.webp",
+      route: "#/zines-w/cleptocrazia",
+      x: 75, y: 49, w: 21, r: -2.8, z: 4
+    },
+    {
+      id: "c-stupor",
+      title: "Abitare l’archivio / Stupor",
+      year: "2021",
+      img: "assets/images/workshop-stupor.webp",
+      route: "#/workshop/abitare-archivio-stupor",
+      x: 2, y: 68, w: 17, r: -5, z: 1
+    },
+    {
+      id: "c-fiumicina",
+      title: "FIUMICINA. RICETTE SOLARI",
+      year: "2025",
+      img: "assets/images/zinesw-fiumicina.webp",
+      route: "#/zines-w/fiumicina-ricette-solari",
+      x: 61, y: 21, w: 16, r: -4.2, z: 2
+    },
+    {
+      id: "c-mi-archivio",
+      title: "MI ARCHIVIO DA SOLA-O",
+      year: "2024",
+      img: "assets/images/zinesw-mi-archivio.webp",
+      route: "#/zines-w/mi-archivio-da-sola-o",
+      x: 42, y: 68, w: 19, r: 2.2, z: 3
+    }
+  ]
+};
