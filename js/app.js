@@ -537,19 +537,50 @@
     `;
   }
 
+  function getCollectionMeta(kind) {
+    const u = ui();
+    if (kind === "workshop") {
+      return {
+        items: DATA.workshops,
+        prefix: "#/workshop/",
+        backHref: "#/workshop",
+        eyebrow: u.workshopEyebrow,
+        title: u.workshopTitle || u.nav.workshop,
+        intro: u.workshopIntro
+      };
+    }
+    if (kind === "special-projects") {
+      return {
+        items: DATA.specialProjects || [],
+        prefix: "#/special-projects/",
+        backHref: "#/special-projects",
+        eyebrow: u.specialProjectsEyebrow,
+        title: u.specialProjectsTitle || u.nav.specialProjects,
+        intro: u.specialProjectsIntro
+      };
+    }
+    return {
+      items: DATA.projects,
+      prefix: "#/projects/",
+      backHref: "#/projects",
+      eyebrow: u.projectsEyebrow,
+      title: u.projectsTitle || u.nav.projects,
+      intro: u.projectsIntro
+    };
+  }
+
   function renderCollectionList(kind) {
     setDefaultTheme();
-    const u = ui();
-    const isWorkshop = kind === "workshop";
-    const items = isWorkshop ? DATA.workshops : DATA.projects;
-    const prefix = isWorkshop ? "#/workshop/" : "#/projects/";
+    const meta = getCollectionMeta(kind);
 
-    const cards = items
+    const cards = meta.items
       .map(
         (item) => `
-      <a class="project-card" href="${prefix}${esc(item.slug)}">
+      <a class="project-card" href="${meta.prefix}${esc(item.slug)}">
         <div class="project-card-media">
-          <img src="${esc(item.cover)}" alt="${esc(item.title)}" loading="lazy" />
+          <img src="${esc(item.cover)}" alt="${esc(item.title)}" loading="lazy"${
+            item.coverPos ? ` style="object-position:${esc(item.coverPos)};"` : ""
+          } />
         </div>
         <div class="project-card-date">${esc(t(item.date))}</div>
         <h2 class="project-card-title">${esc(item.title)}</h2>
@@ -560,9 +591,9 @@
 
     appEl.innerHTML = `
       <section class="view container section-pad">
-        <p class="eyebrow">${esc(isWorkshop ? u.workshopEyebrow : u.projectsEyebrow)}</p>
-        <h1 class="display-title">${esc(isWorkshop ? u.workshopTitle || u.nav.workshop : u.projectsTitle || u.nav.projects)}</h1>
-        <p class="lead">${esc(isWorkshop ? u.workshopIntro : u.projectsIntro)}</p>
+        <p class="eyebrow">${esc(meta.eyebrow)}</p>
+        <h1 class="display-title">${esc(meta.title)}</h1>
+        <p class="lead">${esc(meta.intro)}</p>
         <div class="editorial-grid">${cards}</div>
       </section>
     `;
@@ -571,24 +602,61 @@
   function renderCollectionDetail(kind, slug) {
     setDefaultTheme();
     const u = ui();
-    const isWorkshop = kind === "workshop";
-    const items = isWorkshop ? DATA.workshops : DATA.projects;
-    const item = items.find((x) => x.slug === slug);
+    const meta = getCollectionMeta(kind);
+    const item = meta.items.find((x) => x.slug === slug);
     if (!item) {
       renderCollectionList(kind);
       return;
     }
-    const backHref = isWorkshop ? "#/workshop" : "#/projects";
+
+    const actionButtons = [];
+    if (item.pdf) {
+      actionButtons.push(
+        `<a class="btn" href="${esc(item.pdf.url)}" download target="_blank" rel="noopener">${esc(t(item.pdf.label))} (${esc(item.pdf.size)}) ↗</a>`
+      );
+    }
+    if (item.links && item.links.length) {
+      item.links.forEach((lnk) => {
+        actionButtons.push(
+          `<a class="btn" href="${esc(t(lnk.url))}" target="_blank" rel="noopener">${esc(t(lnk.label))} ↗</a>`
+        );
+      });
+    }
 
     appEl.innerHTML = `
       <section class="view container section-pad">
-        <a class="detail-back" href="${backHref}">← ${esc(u.backToList)}</a>
+        <a class="detail-back" href="${meta.backHref}">← ${esc(u.backToList)}</a>
         <div class="detail-hero">
           <div>
             <p class="eyebrow">${esc(t(item.date))} · ${esc(item.place)}</p>
-            <h1 class="display-title">${esc(item.title)}</h1>
+            <h1 class="display-title" style="${item.subtitle ? "margin-bottom:10px;" : ""}">${esc(item.title)}</h1>
+            ${item.subtitle ? `<p class="mono-meta" style="margin:0 0 24px; letter-spacing:0.08em;">${esc(t(item.subtitle))}</p>` : ""}
             ${t(item.paragraphs).map((p) => `<p class="prose">${esc(p)}</p>`).join("")}
-            ${item.credits ? `<p class="mono-meta" style="margin-top:20px;">${esc(t(item.credits))}</p>` : ""}
+            ${
+              actionButtons.length
+                ? `<div style="margin-top:24px; display:flex; flex-wrap:wrap; gap:12px;">${actionButtons.join("")}</div>`
+                : ""
+            }
+            ${
+              item.activities
+                ? `<div class="detail-contributors">
+                    <p class="eyebrow">${esc(u.activitiesLabel)}</p>
+                    <ul class="contributors-list">
+                      ${t(item.activities).map((act) => `<li>${esc(act)}</li>`).join("")}
+                    </ul>
+                   </div>`
+                : ""
+            }
+            ${
+              item.partners
+                ? `<div class="detail-contributors">
+                    <p class="eyebrow">${esc(u.partnersLabel)}</p>
+                    <ul class="contributors-list">
+                      ${item.partners.map((pt) => `<li>${esc(pt)}</li>`).join("")}
+                    </ul>
+                   </div>`
+                : ""
+            }
             ${
               item.participants
                 ? `<div class="detail-contributors">
@@ -599,13 +667,7 @@
                    </div>`
                 : ""
             }
-            ${
-              item.pdf
-                ? `<div style="margin-top:24px;">
-                     <a class="btn" href="${esc(item.pdf.url)}" download target="_blank" rel="noopener">${esc(t(item.pdf.label))} (${esc(item.pdf.size)}) ↗</a>
-                   </div>`
-                : ""
-            }
+            ${item.credits ? `<p class="mono-meta" style="margin-top:24px;">${esc(t(item.credits))}</p>` : ""}
           </div>
           <div class="detail-cover">
             <img src="${esc(item.cover)}" alt="${esc(item.title)}" />
@@ -657,6 +719,10 @@
       updateChrome("projects");
       if (slug) renderCollectionDetail("projects", slug);
       else renderCollectionList("projects");
+    } else if (section === "special-projects") {
+      updateChrome("specialProjects");
+      if (slug) renderCollectionDetail("special-projects", slug);
+      else renderCollectionList("special-projects");
     } else {
       updateChrome("home");
       renderHome();

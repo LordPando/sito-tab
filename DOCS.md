@@ -23,7 +23,7 @@
 ├── css/
 │   └── style.css        # Design system (tema nero + temi carta Risograph, tipografia Bookman/Libre Baskerville + IBM Plex Mono)
 ├── data/
-│   └── content.js       # Database bilingue ITA/ENG (About, 3 ZINEs, 8 ZINEs w/, 5 Workshop, 5 Progetti Curatoriali, 11 card collage)
+│   └── content.js       # Database bilingue ITA/ENG (About, 3 ZINEs, 8 ZINEs w/, 5 Workshop, 5 Progetti Curatoriali, Progetti Speciali con WILD:CARE, 12 card collage)
 ├── js/
 │   └── app.js           # Hash router, switch lingua, cambio tema automatico, motore drag & click del collage
 └── assets/

@@ -14,10 +14,12 @@ window.TAB_DATA = {
         zines: "ZINEs",
         zinesW: "ZINEs w/",
         workshop: "WORKSHOP",
-        projects: "PROGETTI CURATORIALI"
+        projects: "PROGETTI CURATORIALI",
+        specialProjects: "PROGETTI SPECIALI"
       },
       workshopTitle: "Workshop",
       projectsTitle: "Progetti Curatoriali",
+      specialProjectsTitle: "Progetti Speciali",
       menuOpen: "Menu",
       menuClose: "Chiudi",
       homeHeadline: "Raccolta e condivisione di bibliografie per abbracciare e vivere collettivamente la complessità contemporanea.",
@@ -48,6 +50,12 @@ window.TAB_DATA = {
           title: "Workshop & Progetti",
           route: "#/projects",
           desc: "Laboratori editoriali collaborativi e progetti curatoriali in Italia (2019–2026)."
+        },
+        {
+          num: "05",
+          title: "Progetti Speciali",
+          route: "#/special-projects",
+          desc: "WILD:CARE — ricerca sonora partecipativa, ascolto profondo e co-design tra Firenze e Berlino."
         }
       ],
       backToList: "Torna all'elenco",
@@ -59,6 +67,8 @@ window.TAB_DATA = {
       galleryLabel: "Documentazione visiva",
       worksLabel: "Opere di",
       textsLabel: "Testi di",
+      activitiesLabel: "Tappe e attivazioni",
+      partnersLabel: "Partner e collaborazioni",
       pdfPending: "Edizione cartacea / PDF in caricamento",
       footerNewsletter: "takeawaybibliographies@gmail.com",
       footerInstagram: "Instagram @tab_zine",
@@ -81,7 +91,9 @@ window.TAB_DATA = {
       workshopEyebrow: "Pratiche collettive",
       workshopIntro: "Ogni fase della creazione di una fanzine TAB_zine può essere realizzata come una pratica collettiva. TAB_zine propone workshop, talk e performance legati a diverse pratiche di ricerca, adattandoli al numero delle e dei partecipanti e al pubblico specifico con cui lavora.",
       projectsEyebrow: "Residenze, mostre e festival",
-      projectsIntro: "Progetti curatoriali e formati di ricerca non convenzionali sviluppati insieme ad archivi, musei, festival e circoli culturali tra il 2024 e il 2026."
+      projectsIntro: "Progetti curatoriali e formati di ricerca non convenzionali sviluppati insieme ad archivi, musei, festival e circoli culturali tra il 2024 e il 2026.",
+      specialProjectsEyebrow: "Ricerca transdisciplinare e partenariati europei",
+      specialProjectsIntro: "Progetti speciali di ricerca artistica, pratiche sonore partecipative e cooperazione culturale europea ideati e coordinati da TAB | Take Away Bibliographies insieme a partner internazionali, istituzioni e comunità locali."
     },
     en: {
       brandSub: "Take Away Bibliographies",
@@ -91,10 +103,12 @@ window.TAB_DATA = {
         zines: "ZINEs",
         zinesW: "ZINEs w/",
         workshop: "WORKSHOP",
-        projects: "CURATORIAL PROJECTS"
+        projects: "CURATORIAL PROJECTS",
+        specialProjects: "SPECIAL PROJECTS"
       },
       workshopTitle: "Workshop",
       projectsTitle: "Curatorial Projects",
+      specialProjectsTitle: "Special Projects",
       menuOpen: "Menu",
       menuClose: "Close",
       homeHeadline: "Bibliographies collection and sharing to collectively embrace and enjoy contemporary complexity.",
@@ -125,6 +139,12 @@ window.TAB_DATA = {
           title: "Workshops & Projects",
           route: "#/projects",
           desc: "Collaborative publishing workshops and curatorial projects across Italy (2019–2026)."
+        },
+        {
+          num: "05",
+          title: "Special Projects",
+          route: "#/special-projects",
+          desc: "WILD:CARE — participatory sound research, deep listening, and co-design between Florence and Berlin."
         }
       ],
       backToList: "Back to list",
@@ -136,6 +156,8 @@ window.TAB_DATA = {
       galleryLabel: "Visual documentation",
       worksLabel: "Works by",
       textsLabel: "Texts by",
+      activitiesLabel: "Milestones & activations",
+      partnersLabel: "Partners & collaborations",
       pdfPending: "Print edition / PDF upload pending",
       footerNewsletter: "takeawaybibliographies@gmail.com",
       footerInstagram: "Instagram @tab_zine",
@@ -158,7 +180,9 @@ window.TAB_DATA = {
       workshopEyebrow: "Collective practices",
       workshopIntro: "Every step leading to the creation of a TAB_zine fanzine can be carried out as a collective practice. TAB_zine proposes workshops, talks, and performances connected to different research practices, adapting them to the number of participants and the specific audience.",
       projectsEyebrow: "Residencies, exhibitions & festivals",
-      projectsIntro: "Curatorial projects and unconventional research formats developed together with archives, museums, festivals, and cultural spaces between 2024 and 2026."
+      projectsIntro: "Curatorial projects and unconventional research formats developed together with archives, museums, festivals, and cultural spaces between 2024 and 2026.",
+      specialProjectsEyebrow: "Transdisciplinary research & European partnerships",
+      specialProjectsIntro: "Special artistic research projects, participatory sound practices, and European cultural collaborations conceived and coordinated by TAB | Take Away Bibliographies with international partners, institutions, and local communities."
     }
   },
 
@@ -862,6 +886,81 @@ window.TAB_DATA = {
     }
   ],
 
+  /* Special Projects — Transnational & participatory research */
+  specialProjects: [
+    {
+      slug: "wild-care",
+      title: "WILD:CARE",
+      subtitle: {
+        it: "[WALK, INSPIRE, LISTEN, DESIGN : CARE]",
+        en: "[WALK, INSPIRE, LISTEN, DESIGN : CARE]"
+      },
+      date: { it: "Marzo 2026 – Febbraio 2027", en: "March 2026 – February 2027" },
+      place: "Firenze · Prato · Berlino",
+      cover: "assets/images/special-wildcare-cover.jpg",
+      coverPos: "center 68%",
+      gallery: [
+        "assets/images/special-wildcare-riottosa-1.jpg",
+        "assets/images/special-wildcare-riottosa-2.jpg",
+        "assets/images/special-wildcare-riottosa-3.jpg",
+        "assets/images/special-wildcare-training-1.jpg",
+        "assets/images/special-wildcare-training-2.jpg",
+        "assets/images/special-wildcare-training-3.jpg"
+      ],
+      pdf: null,
+      links: [
+        {
+          url: { it: "https://wildcareproject.org/it/", en: "https://wildcareproject.org/" },
+          label: { it: "Sito ufficiale wildcareproject.org", en: "Official website wildcareproject.org" }
+        },
+        {
+          url: { it: "https://siascolta.it", en: "https://siascolta.it" },
+          label: { it: "Firenze si ascolta (siascolta.it)", en: "Firenze si ascolta (siascolta.it)" }
+        }
+      ],
+      paragraphs: {
+        it: [
+          "WILD:CARE [WALK, INSPIRE, LISTEN, DESIGN : CARE] è uno spazio di ricerca artistica, scambio transdisciplinare e metodo partecipativo fondato sul suono, sviluppato tra l’area metropolitana di Firenze e Berlino e cofinanziato dall’Unione europea attraverso il programma Erasmus+ (KA210-YOU).",
+          "Utilizzando pratiche sound-based — soundwalking, deep listening, sound mapping, cultural probing e co-design — il progetto coinvolge giovani tra i 18 e i 30 anni (inclusi partecipanti con disabilità e/o minori opportunità), operator3 giovanili, artist3 e realtà territoriali per rafforzare il rapporto con lo spazio pubblico, il benessere collettivo e la giustizia urbana, sonora e ambientale.",
+          "Cuore del percorso è la co-creazione del Listening Kit: un toolkit pratico, replicabile e gratuito composto da schede (probes), un mazzo di carte e un’applicazione web di registrazione e ascolto. Partendo dalla prospettiva del Deaf Gain — in cui l’ascolto passa per la vibrazione, il tatto e la vista tanto quanto per l’orecchio — WILD:CARE trasforma il cammino e il rallentamento intenzionale in pratiche insieme artistiche e politiche per rispondere a sfide urbane quali sovraffollamento turistico, inquinamento acustico e carenza di spazi civici accessibili.",
+          "Nato dall’esperienza di Passæggi Sonori di Æ (Aldo Scarpitta e Marco Berni, Piccolo Teatro di Milano con Mare Culturale Urbano, 2025), il progetto si articola tra formazione di giovani facilitator3, attivazioni pubbliche nello spazio urbano e la creazione di celle sonore diffuse."
+        ],
+        en: [
+          "WILD:CARE [WALK, INSPIRE, LISTEN, DESIGN : CARE] is an artistic research space, transdisciplinary exchange, and sound-based participatory method piloted between the metropolitan areas of Florence and Berlin, co-funded by the European Union through the Erasmus+ programme (KA210-YOU).",
+          "Drawing on sound-based practices — soundwalking, deep listening, sound mapping, cultural probing, and co-design — the project engages young people aged 18 to 30 (including participants with disabilities and/or fewer opportunities), youth workers, artists, and grassroots organizations to strengthen their relationship with public space, collective wellbeing, and urban, sound, and environmental justice.",
+          "At the core of the project is the co-creation of the Listening Kit: a practical, replicable, open-access toolkit comprising worksheets (probes), a card deck, and a recording and listening web app. Grounded in Deaf Gain — where listening happens through vibration, touch, and sight as much as through the ear — WILD:CARE reimagines walking and intentional slowing down as both artistic and political practices addressing overtourism, noise pollution, and access to civic space.",
+          "Growing out of Passæggi Sonori by Æ (Aldo Scarpitta and Marco Berni, produced by Piccolo Teatro di Milano with Mare Culturale Urbano, 2025), the twelve-month pathway unfolds across youth facilitator trainings, outdoor urban activations, and diffuse sound cells."
+        ]
+      },
+      activities: {
+        it: [
+          "Aprile 2026 · Kick-off a Rifredi (Società di Mutuo Soccorso di Rifredi, Firenze) — Tre giornate inaugurali tra i partner europei con passeggiate d’ascolto, mappe sonore su fotografie aeree e prima sperimentazione delle schede.",
+          "8–9 luglio 2026 · WILD:CARE Training (Centro per l’arte contemporanea Luigi Pecci, Prato) — Due giornate intensive su deep listening e co-design di cultural probes per giovani facilitator3 under 30 dentro e intorno al museo.",
+          "26 settembre 2026 · WILD:CARE @ La Riottosa (Galluzzo, Firenze) — Attivazione partecipativa nell’area verde articolata in cinque spot d’ascolto, contromappatura collettiva dei desideri sonori e paesaggio sonoro generativo condiviso.",
+          "10–13 dicembre 2026 · Firenze si ascolta (Biblioteca delle Oblate, GADA Playhouse e celle sonore diffuse, Firenze) — Evento pilota cittadino con esplorazioni autonome e mediate tramite il Listening Kit e performance sonore dal vivo.",
+          "Inverno 2026–2027 · Pilota di Berlino e Conferenza finale (Berlino / Firenze e online, febbraio 2027) — Sperimentazione a cura di Comparative Research Network e presentazione pubblica del Listening Kit open access."
+        ],
+        en: [
+          "April 2026 · Kick-off at Rifredi (Società di Mutuo Soccorso di Rifredi, Florence) — Three opening days among the European partners featuring listening walks, sound maps on aerial photographs, and first worksheet trials.",
+          "8–9 July 2026 · WILD:CARE Training (Centro per l’arte contemporanea Luigi Pecci, Prato) — Two intensive training days on deep listening and cultural probe co-design for under-30 facilitators inside and around the museum.",
+          "26 September 2026 · WILD:CARE @ La Riottosa (Galluzzo, Florence) — Participatory park activation across five listening spots, collective counter-mapping of sonic desires, and a shared generative soundscape.",
+          "10–13 December 2026 · Firenze si ascolta (Biblioteca delle Oblate, GADA Playhouse, and diffuse sound cells across Florence) — City-wide Florence pilot featuring self-guided and mediated explorations with the Listening Kit and live sound performances.",
+          "Winter 2026–2027 · Berlin Pilot & Final Conference (Berlin / Florence and online, February 2027) — Local pilot led by Comparative Research Network and public release of the open-access Listening Kit."
+        ]
+      },
+      partners: [
+        "TAB | Take Away Bibliographies ETS — Firenze (Coordinatore / Coordinator)",
+        "CRN — Comparative Research Network e.V. — Berlino (Partner)",
+        "Codesign Toscana ETS — Supporto metodologico / Methodological support",
+        "Centro per l’arte contemporanea Luigi Pecci — Prato (Collaborazione Training / Training venue partner)"
+      ],
+      credits: {
+        it: "Un progetto di TAB | Take Away Bibliographies ETS e CRN – Comparative Research Network e.V., in collaborazione con Codesign Toscana ETS, cofinanziato dall’Unione europea nell’ambito del programma Erasmus+ “Small-scale partnerships in youth (KA210-YOU)” — Convenzione n. 2025-2-IT03-KA210-YOU-000375840. Foto: Ginevra Veloci (La Riottosa), Luca Del Pia / Centro Pecci (WILD:CARE Training).",
+        en: "A project by TAB | Take Away Bibliographies ETS and CRN – Comparative Research Network e.V., in collaboration with Codesign Toscana ETS, co-funded by the European Union under the Erasmus+ programme “Small-scale partnerships in youth (KA210-YOU)” — Grant agreement no. 2025-2-IT03-KA210-YOU-000375840. Photos: Ginevra Veloci (La Riottosa), Luca Del Pia / Centro Pecci (WILD:CARE Training)."
+      }
+    }
+  ],
+
   /* Home page dynamic draggable collage items (coordinates in % of canvas) */
   collage: [
     {
@@ -951,6 +1050,14 @@ window.TAB_DATA = {
       img: "assets/images/zinesw-mi-archivio.webp",
       route: "#/zines-w/mi-archivio-da-sola-o",
       x: 42, y: 68, w: 19, r: 2.2, z: 3
+    },
+    {
+      id: "c-wildcare",
+      title: "WILD:CARE",
+      year: "2026",
+      img: "assets/images/special-wildcare-cover.jpg",
+      route: "#/special-projects/wild-care",
+      x: 21, y: 63, w: 18, r: -2.4, z: 6
     }
   ]
 };
