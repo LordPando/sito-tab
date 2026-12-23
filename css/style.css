@@ -21,9 +21,13 @@
   --zine-ink-muted: rgba(20, 20, 20, 0.72);
   --zine-rule: rgba(20, 20, 20, 0.22);
 
-  /* Typography — matching TAB's Bookman Old Style / Century identity */
-  --font-serif: "Bookman Old Style", "URW Bookman", "Libre Baskerville", "Century", Georgia, serif;
-  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  /* Typography — TAB brand hierarchy:
+     - Original font: Andale Mono
+     - Primary font: JetBrains Mono (Medium 500 UPPERCASE for titles, Light 300 lowercase for links & notes)
+     - Secondary font: JT Leonor Light (Light 300 for paragraphs) */
+  --font-orig: "Andale Mono", "JetBrains Mono", ui-monospace, monospace;
+  --font-mono: "JetBrains Mono", "Andale Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-body: "JT Leonor Light", "JT Leonor", "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
 
   /* Spacing & sizing */
   --sidebar-w: 236px;
@@ -49,9 +53,10 @@ body {
   min-height: 100vh;
   background-color: var(--bg);
   color: var(--ink);
-  font-family: var(--font-serif);
+  font-family: var(--font-body);
+  font-weight: 300;
   font-size: 16px;
-  line-height: 1.65;
+  line-height: 1.68;
   overflow-x: hidden;
   transition: background-color 0.55s var(--ease), color 0.4s var(--ease);
 }
@@ -167,9 +172,10 @@ body.theme-paper ::selection {
 
 .wordmark-mobile {
   display: none;
-  font-family: var(--font-serif);
-  font-weight: 700;
-  font-size: 1.02rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 1rem;
   letter-spacing: 0.12em;
   padding: 4px 9px;
   border: 1.5px solid var(--ink);
@@ -194,6 +200,8 @@ body.theme-paper ::selection {
 
 .nav-link {
   font-family: var(--font-mono);
+  font-weight: 300;
+  text-transform: lowercase;
   font-size: 0.82rem;
   letter-spacing: 0.03em;
   line-height: 1.4;
@@ -247,6 +255,8 @@ body.theme-paper ::selection {
   align-items: center;
   gap: 5px;
   font-family: var(--font-mono);
+  font-weight: 300;
+  text-transform: lowercase;
   font-size: 0.74rem;
   letter-spacing: 0.06em;
 }
@@ -258,6 +268,8 @@ body.theme-paper ::selection {
 }
 
 .lang-btn {
+  font-weight: 300;
+  text-transform: lowercase;
   padding: 2px 0;
   color: var(--ink);
   opacity: 0.42;
@@ -277,9 +289,10 @@ body.theme-paper ::selection {
 .menu-toggle {
   display: none;
   font-family: var(--font-mono);
+  font-weight: 300;
   font-size: 0.75rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
   padding: 6px 10px;
   border: 1px solid var(--rule-strong);
 }
@@ -321,43 +334,55 @@ body.theme-paper ::selection {
   padding-bottom: clamp(56px, 8vw, 112px);
 }
 
-/* Typography utilities */
+/* Typography utilities:
+   - Titles: JetBrains Mono Medium (500) UPPERCASE
+   - Links & notes: JetBrains Mono Light (300) lowercase
+   - Paragraphs: JT Leonor Light (300) */
 .eyebrow {
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 0.74rem;
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
   color: var(--ink-muted);
   margin: 0 0 14px;
 }
 
 .display-title {
-  font-size: clamp(2.1rem, 5vw, 4.1rem);
-  font-weight: 400;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: clamp(1.85rem, 4.1vw, 3.35rem);
+  line-height: 1.12;
+  letter-spacing: 0.02em;
   margin: 0 0 24px;
 }
 
 .section-title {
-  font-size: clamp(1.5rem, 3vw, 2.4rem);
-  font-weight: 400;
-  line-height: 1.18;
-  letter-spacing: -0.015em;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: clamp(1.35rem, 2.5vw, 2.05rem);
+  line-height: 1.2;
+  letter-spacing: 0.02em;
   margin: 0 0 16px;
 }
 
 .lead {
-  font-size: clamp(1.05rem, 1.6vw, 1.28rem);
-  line-height: 1.58;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: clamp(1.04rem, 1.5vw, 1.24rem);
+  line-height: 1.62;
   max-width: 68ch;
   color: var(--ink);
   margin: 0 0 20px;
 }
 
 .prose {
-  font-size: 1rem;
-  line-height: 1.72;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.98rem;
+  line-height: 1.74;
   max-width: 66ch;
   color: var(--ink-muted);
 }
@@ -368,21 +393,24 @@ body.theme-paper .prose {
 
 .mono-meta {
   font-family: var(--font-mono);
+  font-weight: 300;
+  text-transform: lowercase;
   font-size: 0.75rem;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.04em;
   color: var(--ink-muted);
 }
 
-/* Crisp Editorial Button */
+/* Crisp Editorial Button (link/action: JetBrains Mono Light lowercase) */
 .btn {
   display: inline-flex;
   align-items: center;
   gap: 10px;
   font-family: var(--font-mono);
-  font-size: 0.74rem;
-  letter-spacing: 0.09em;
-  text-transform: uppercase;
-  padding: 11px 18px;
+  font-weight: 300;
+  font-size: 0.76rem;
+  letter-spacing: 0.05em;
+  text-transform: lowercase;
+  padding: 10px 18px;
   border: 1px solid var(--ink);
   color: var(--ink);
   transition: background-color 0.22s var(--ease), color 0.22s var(--ease), transform 0.2s var(--ease);
@@ -438,11 +466,12 @@ body.theme-paper .btn:hover {
 }
 
 .home-manifesto-line {
-  font-size: clamp(1rem, 1.9vw, 1.38rem);
-  font-weight: 400;
-  line-height: 1.38;
-  max-width: 44ch;
-  letter-spacing: -0.01em;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: clamp(1rem, 1.75vw, 1.3rem);
+  line-height: 1.48;
+  max-width: 48ch;
+  letter-spacing: 0.005em;
   margin: 0;
   color: var(--ink);
 }
@@ -456,18 +485,20 @@ body.theme-paper .btn:hover {
 
 .collage-hint {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
   color: var(--ink-faint);
   margin-right: 6px;
 }
 
 .collage-ctrl-btn {
   font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
   padding: 6px 11px;
   border: 1px solid var(--rule-strong);
   color: var(--ink-muted);
@@ -542,15 +573,20 @@ body.theme-paper .btn:hover {
 }
 
 .collage-caption-title {
-  font-family: var(--font-serif);
-  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.74rem;
+  letter-spacing: 0.03em;
   line-height: 1.25;
 }
 
 .collage-caption-year {
   font-family: var(--font-mono);
+  font-weight: 300;
+  text-transform: lowercase;
   font-size: 0.66rem;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.05em;
   color: #d6d1c8;
   white-space: nowrap;
 }
@@ -610,23 +646,30 @@ body.theme-paper .btn:hover {
 }
 
 .index-card-num {
-  font-family: var(--font-mono);
-  font-size: 0.68rem;
-  letter-spacing: 0.12em;
+  font-family: var(--font-orig);
+  font-weight: 300;
+  text-transform: lowercase;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
   color: var(--ink-faint);
 }
 
 .index-card-title {
-  font-size: 1.25rem;
-  font-weight: 400;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 1.05rem;
+  letter-spacing: 0.03em;
   margin: 0;
 }
 
 .index-card-desc {
+  font-family: var(--font-body);
+  font-weight: 300;
   font-size: 0.88rem;
   color: var(--ink-muted);
   margin: 0;
-  line-height: 1.5;
+  line-height: 1.55;
 }
 
 /* ==========================================================================
@@ -650,14 +693,17 @@ body.theme-paper .btn:hover {
 }
 
 .process-step-num {
-  font-family: var(--font-mono);
+  font-family: var(--font-orig);
+  font-weight: 300;
   font-size: 0.72rem;
   color: var(--ink-faint);
-  letter-spacing: 0.1em;
+  letter-spacing: 0.08em;
 }
 
 .process-step-label {
-  font-size: 1rem;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 0.96rem;
   margin-top: 4px;
 }
 
@@ -693,23 +739,28 @@ body.theme-paper .btn:hover {
 
 .zine-slab-num {
   font-family: var(--font-mono);
-  font-size: 0.85rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 0.82rem;
+  letter-spacing: 0.06em;
+  text-transform: lowercase;
   margin-bottom: 10px;
   color: rgba(20, 20, 20, 0.68);
 }
 
 .zine-slab-title {
-  font-size: clamp(2.4rem, 5.5vw, 4.6rem);
-  font-weight: 400;
-  line-height: 0.98;
-  letter-spacing: -0.025em;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: clamp(2.2rem, 4.8vw, 3.9rem);
+  line-height: 1.02;
+  letter-spacing: 0.02em;
   margin: 0 0 18px;
 }
 
 .zine-slab-meta {
   font-family: var(--font-mono);
+  font-weight: 300;
+  text-transform: lowercase;
   font-size: 0.78rem;
   line-height: 1.7;
   margin: 0 0 24px;
@@ -754,9 +805,10 @@ body.theme-paper .btn:hover {
   align-items: center;
   gap: 8px;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 0.75rem;
+  letter-spacing: 0.05em;
+  text-transform: lowercase;
   margin-bottom: 28px;
   opacity: 0.75;
   transition: opacity 0.2s var(--ease);
@@ -800,18 +852,199 @@ body.theme-paper .btn:hover {
   margin: 12px 0 0;
   display: grid;
   gap: 6px;
+  font-family: var(--font-body);
+  font-weight: 300;
   font-size: 0.95rem;
 }
 
-.detail-gallery {
-  margin-top: clamp(40px, 6vw, 72px);
+/* ==========================================================================
+   Interactive Project Slideshows (with verbatim photo credits)
+   ========================================================================== */
+.detail-slideshows {
+  margin-top: clamp(44px, 6vw, 76px);
   display: grid;
-  gap: 24px;
+  gap: clamp(36px, 5vw, 60px);
 }
 
-.detail-gallery img {
+.slideshow {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.slideshow:focus {
+  outline: none;
+}
+
+.slideshow:focus-visible .slideshow-stage {
+  outline: 1.5px solid var(--ink);
+  outline-offset: 4px;
+}
+
+.slideshow-title {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  margin: 0 0 2px;
+  color: var(--ink);
+}
+
+.slideshow-stage {
+  position: relative;
   width: 100%;
-  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.22);
+  aspect-ratio: 16 / 10;
+  max-height: 76vh;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--rule);
+  overflow: hidden;
+  cursor: pointer;
+  user-select: none;
+}
+
+body.theme-paper .slideshow-stage {
+  background: rgba(20, 20, 20, 0.045);
+  border-color: rgba(20, 20, 20, 0.16);
+}
+
+@media (max-width: 720px) {
+  .slideshow-stage {
+    aspect-ratio: 4 / 3;
+  }
+}
+
+.slideshow-slide {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(8px, 1.5vw, 18px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.34s var(--ease);
+}
+
+.slideshow-slide.is-active {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.slideshow-slide img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.28);
+}
+
+.slideshow-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 5;
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-mono);
+  font-weight: 300;
+  font-size: 1rem;
+  color: var(--ink);
+  background: rgba(10, 10, 10, 0.68);
+  border: 1px solid var(--rule-strong);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  transition: background-color 0.2s var(--ease), color 0.2s var(--ease), opacity 0.2s var(--ease);
+}
+
+body.theme-paper .slideshow-nav {
+  background: rgba(245, 243, 239, 0.78);
+  color: #141414;
+  border-color: rgba(20, 20, 20, 0.32);
+}
+
+.slideshow-nav:hover {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+body.theme-paper .slideshow-nav:hover {
+  background: #141414;
+  color: #f5f3ef;
+}
+
+.slideshow-prev {
+  left: 14px;
+}
+
+.slideshow-next {
+  right: 14px;
+}
+
+.slideshow-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: 22px;
+}
+
+.slideshow-credit {
+  font-family: var(--font-mono);
+  font-weight: 300;
+  text-transform: lowercase;
+  font-size: 0.74rem;
+  letter-spacing: 0.03em;
+  color: var(--ink-muted);
+}
+
+.slideshow-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-left: auto;
+}
+
+.slideshow-dots {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  max-width: 340px;
+}
+
+.slideshow-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--ink);
+  opacity: 0.24;
+  transition: opacity 0.2s var(--ease), transform 0.2s var(--ease);
+}
+
+.slideshow-dot:hover {
+  opacity: 0.6;
+}
+
+.slideshow-dot.is-active {
+  opacity: 1;
+  transform: scale(1.25);
+}
+
+.slideshow-counter {
+  font-family: var(--font-mono);
+  font-weight: 300;
+  text-transform: lowercase;
+  font-size: 0.72rem;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+  white-space: nowrap;
 }
 
 /* ==========================================================================
@@ -851,20 +1084,26 @@ body.theme-paper .btn:hover {
 
 .project-card-date {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  text-transform: lowercase;
   color: var(--ink-faint);
 }
 
 .project-card-title {
-  font-size: 1.28rem;
-  font-weight: 400;
-  line-height: 1.28;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 1.05rem;
+  letter-spacing: 0.025em;
+  line-height: 1.32;
   margin: 0;
 }
 
 .project-card-place {
+  font-family: var(--font-body);
+  font-weight: 300;
   font-size: 0.88rem;
   color: var(--ink-muted);
   margin: 0;
@@ -906,8 +1145,10 @@ body.theme-paper .btn:hover {
 .questions-list li {
   padding: 16px 0;
   border-bottom: 1px solid var(--rule);
-  font-size: 1.05rem;
-  font-style: italic;
+  font-family: var(--font-body);
+  font-weight: 300;
+  font-size: 1.02rem;
+  font-style: normal;
 }
 
 .team-grid {
@@ -923,24 +1164,31 @@ body.theme-paper .btn:hover {
 }
 
 .team-name {
-  font-size: 1.15rem;
+  font-family: var(--font-mono);
+  font-weight: 500;
+  text-transform: uppercase;
+  font-size: 0.98rem;
+  letter-spacing: 0.03em;
   margin: 0 0 4px;
 }
 
 .team-role {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
+  font-weight: 300;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: lowercase;
   color: var(--ink-muted);
   margin: 0 0 10px;
 }
 
 .team-bio {
+  font-family: var(--font-body);
+  font-weight: 300;
   font-size: 0.9rem;
   color: var(--ink-muted);
   margin: 0;
-  line-height: 1.58;
+  line-height: 1.6;
 }
 
 .docs-bar {
@@ -969,21 +1217,40 @@ body.theme-paper .btn:hover {
   justify-content: space-between;
   gap: 18px;
   font-family: var(--font-mono);
-  font-size: 0.72rem;
-  letter-spacing: 0.06em;
+  font-weight: 300;
+  text-transform: lowercase;
+  font-size: 0.74rem;
+  letter-spacing: 0.04em;
   color: var(--ink-muted);
 }
 
 .footer-links {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   gap: 20px;
+}
+
+.footer-icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-muted);
+  transition: color 0.2s var(--ease), opacity 0.2s var(--ease);
+}
+
+.footer-icon-link:hover {
+  color: var(--ink);
 }
 
 .footer-links a:hover {
   color: var(--ink);
   text-decoration: underline;
   text-underline-offset: 4px;
+}
+
+.footer-links .footer-icon-link:hover {
+  text-decoration: none;
 }
 
 @media (max-width: 860px) {

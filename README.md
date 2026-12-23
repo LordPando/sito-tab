@@ -17,7 +17,7 @@ sito-tab/
 └── assets/
     ├── images/          # 34 immagini WebP ottimizzate dal portfolio ufficiale (nov. 2026)
     ├── textures/        # 11 texture di carta Risograph campionate dalle fanzine originali
-    └── files/           # 6 PDF originali scaricabili (Manifesto, Ø EMPTY, 1 URGENT, LPSI, Cleptocrazia, Macelli Freschi)
+    └── files/           # 6 PDF originali scaricabili (Statuto TAB ETS, Ø EMPTY, 1 URGENT, LPSI, Cleptocrazia, Macelli Freschi)
 ```
 
 ## Funzionalità principali

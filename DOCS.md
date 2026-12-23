@@ -11,7 +11,8 @@
 3. **Fonti dal PPTX ufficiale (`TAB PORTFOLIO_compressed (1).pptx`):** estratti tutti i testi e le 34 immagini ad alta risoluzione (convertite in WebP ottimizzato: **4,60 MB totali** anziché ~50 MB).
 4. **Temi carta Risograph nelle sezioni ZINEs:** campionate le cromie reali dalle copertine/pagine originali e generate 11 texture di carta porosa (`assets/textures/*.webp`). La sezione `ZINEs` mostra bande a tutta larghezza sui colori originali (`Ø EMPTY` `#d5a8b3`, `1 URGENT` `#ded97d`, `2 AUTHENTIC` `#c1cfb9`) e l'apertura di ogni singola zine (`ZINEs` e `ZINEs w/`) commuta l'intera pagina sul suo sfondo materico con testo scuro ad alto contrasto.
 5. **Bilinguismo `ITA` / `ENG`:** selettore persistente (`localStorage`) che aggiorna istantaneamente interfaccia e contenuti mantenendo **intatti nomi propri, titoli di progetto e nomi di luoghi**.
-6. **File reali scaricabili ("upload file non immagini"):** collegati 6 PDF originali estratti da Google Drive in `assets/files/` (`TAB_manifesto.pdf`, `EMPTY_Repository.pdf`, `URGENT_Clickable_TAB_ZINE.pdf`, `LPSI_Le_Parole_Sono_Importanti.pdf`, `Cleptocrazia_Climate_Change.pdf`, `TAB_Macelli_Freschi_ED.pdf`).
+6. **File reali scaricabili ("upload file non immagini"):** collegati 6 PDF originali in `assets/files/` (`TAB_statuto.pdf`, `EMPTY_Repository.pdf`, `URGENT_Clickable_TAB_ZINE.pdf`, `LPSI_Le_Parole_Sono_Importanti.pdf`, `Cleptocrazia_Climate_Change.pdf`, `TAB_Macelli_Freschi_ED.pdf`).
+7. **Sistema tipografico TAB e slideshow fotografici:** gerarchia tipografica su **Andale Mono** (font originale), **JetBrains Mono** (Medium maiuscolo per i titoli, Light minuscolo per link e note) e **JT Leonor Light** (paragrafi); tutte le serie fotografiche del sito storico integrate come slideshow interattivi con crediti d'autore preservati.
 
 ---
 

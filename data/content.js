@@ -61,17 +61,19 @@ window.TAB_DATA = {
       backToList: "Torna all'elenco",
       openProject: "Apri scheda",
       downloadPdf: "Scarica PDF",
-      downloadManifesto: "Scarica TAB_manifesto.pdf",
+      downloadStatuto: "Scarica TAB_statuto.pdf",
+      footerStatuto: "Statuto PDF",
       contributorsLabel: "Contributor",
       creditsLabel: "Crediti",
       galleryLabel: "Documentazione visiva",
+      slidePrev: "Foto precedente",
+      slideNext: "Foto successiva",
       worksLabel: "Opere di",
       textsLabel: "Testi di",
       activitiesLabel: "Tappe e attivazioni",
       partnersLabel: "Partner e collaborazioni",
       pdfPending: "Edizione cartacea / PDF in caricamento",
       footerNewsletter: "takeawaybibliographies@gmail.com",
-      footerInstagram: "Instagram @tab_zine",
       footerLocation: "Firenze, Italia · dal 2019",
       processEyebrow: "Metodo — 4 fasi",
       questionsTitle: "Ci interroghiamo",
@@ -150,17 +152,19 @@ window.TAB_DATA = {
       backToList: "Back to list",
       openProject: "Open issue",
       downloadPdf: "Download PDF",
-      downloadManifesto: "Download TAB_manifesto.pdf",
+      downloadStatuto: "Download TAB_statuto.pdf",
+      footerStatuto: "Statuto PDF",
       contributorsLabel: "Contributors",
       creditsLabel: "Credits",
       galleryLabel: "Visual documentation",
+      slidePrev: "Previous photo",
+      slideNext: "Next photo",
       worksLabel: "Works by",
       textsLabel: "Texts by",
       activitiesLabel: "Milestones & activations",
       partnersLabel: "Partners & collaborations",
       pdfPending: "Print edition / PDF upload pending",
       footerNewsletter: "takeawaybibliographies@gmail.com",
-      footerInstagram: "Instagram @tab_zine",
       footerLocation: "Firenze, Italy · since 2019",
       processEyebrow: "Method — 4 steps",
       questionsTitle: "We interrogate",
@@ -269,9 +273,9 @@ window.TAB_DATA = {
     ],
     files: [
       {
-        label: { it: "TAB Manifesto (PDF)", en: "TAB Manifesto (PDF)" },
-        url: "assets/files/TAB_manifesto.pdf",
-        size: "107 KB"
+        label: { it: "Statuto TAB ETS (PDF)", en: "TAB ETS Statute / Bylaws (PDF)" },
+        url: "assets/files/TAB_statuto.pdf",
+        size: "129 KB"
       }
     ]
   },
@@ -286,7 +290,15 @@ window.TAB_DATA = {
       bgColor: "#d5a8b3",
       texture: "assets/textures/paper-empty.webp",
       cover: "assets/images/zine-0-empty-cover.webp",
-      gallery: ["assets/images/zine-0-empty-spread.webp", "assets/images/zines-overview.webp"],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/zine-empty-orig.jpg",
+            "assets/images/zine-0-empty-spread.webp",
+            "assets/images/zines-overview.webp"
+          ]
+        }
+      ],
       pdf: {
         url: "assets/files/EMPTY_Repository.pdf",
         label: { it: "Scarica Ø EMPTY — Repository PDF", en: "Download Ø EMPTY — Repository PDF" },
@@ -317,7 +329,14 @@ window.TAB_DATA = {
       bgColor: "#ded97d",
       texture: "assets/textures/paper-urgent.webp",
       cover: "assets/images/zine-1-urgent-cover.webp",
-      gallery: ["assets/images/zine-1-urgent-spread.webp"],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/zine-urgent-orig.jpg",
+            "assets/images/zine-1-urgent-spread.webp"
+          ]
+        }
+      ],
       pdf: {
         url: "assets/files/URGENT_Clickable_TAB_ZINE.pdf",
         label: { it: "Scarica 1 URGENT — Clickable PDF", en: "Download 1 URGENT — Clickable PDF" },
@@ -348,7 +367,14 @@ window.TAB_DATA = {
       bgColor: "#c1cfb9",
       texture: "assets/textures/paper-authentic.webp",
       cover: "assets/images/zine-2-authentic-cover.webp",
-      gallery: [],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/zine-authentic-orig.jpg",
+            "assets/images/zine-2-authentic-cover.webp"
+          ]
+        }
+      ],
       pdf: null,
       contributors: [
         "Cuicuocua",
@@ -379,7 +405,16 @@ window.TAB_DATA = {
       bgColor: "#d4d0c4",
       texture: "assets/textures/paper-lpsi.webp",
       cover: "assets/images/zinesw-lpsi.webp",
-      gallery: ["assets/images/curatorial-lpsi.webp"],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/lpsi-zine-01.jpg",
+            "assets/images/orig/lpsi-zine-02.jpg",
+            "assets/images/orig/lpsi-zine-03.jpg",
+            "assets/images/orig/lpsi-zine-04.jpg"
+          ]
+        }
+      ],
       pdf: {
         url: "assets/files/LPSI_Le_Parole_Sono_Importanti.pdf",
         label: { it: "Scarica LPSI (PDF)", en: "Download LPSI (PDF)" },
@@ -414,7 +449,37 @@ window.TAB_DATA = {
       bgColor: "#bab7b0",
       texture: "assets/textures/paper-dialoghi.webp",
       cover: "assets/images/zinesw-dialoghi-sottosuolo.webp",
-      gallery: ["assets/images/curatorial-dialoghi.webp"],
+      slideshows: [
+        {
+          title: {
+            it: "Tuning for relationships — Sofia Salvatori",
+            en: "Tuning for relationships — Sofia Salvatori"
+          },
+          images: [
+            "assets/images/orig/dialoghi-tfr-01.jpg",
+            "assets/images/orig/dialoghi-tfr-02.jpg",
+            "assets/images/orig/dialoghi-tfr-03.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "Residenza — Pollinaria / Video Sound Art",
+            en: "Residency — Pollinaria / Video Sound Art"
+          },
+          images: [
+            "assets/images/orig/dialoghi-res-01.jpg",
+            "assets/images/orig/dialoghi-res-02.jpg",
+            "assets/images/orig/dialoghi-res-03.jpg",
+            "assets/images/orig/dialoghi-res-04.jpg",
+            "assets/images/orig/dialoghi-res-05.jpg",
+            "assets/images/orig/dialoghi-res-06.jpg",
+            "assets/images/orig/dialoghi-res-07.jpg",
+            "assets/images/orig/dialoghi-res-08.jpg",
+            "assets/images/orig/dialoghi-res-09.jpg",
+            "assets/images/orig/dialoghi-res-10.jpg"
+          ]
+        }
+      ],
       pdf: null,
       contributors: [
         "SCENDERE — Sofia Salvatori",
@@ -448,7 +513,50 @@ window.TAB_DATA = {
       bgColor: "#c9bcc0",
       texture: "assets/textures/paper-uno-qualcuno.webp",
       cover: "assets/images/zinesw-uno-qualcuno.webp",
-      gallery: ["assets/images/curatorial-uno-qualcuno.webp"],
+      slideshows: [
+        {
+          title: {
+            it: "Residenza — Archivio Andrea Marescalchi",
+            en: "Residency — Archivio Andrea Marescalchi"
+          },
+          credit: "foto credits Giulia Lenzi",
+          images: [
+            "assets/images/orig/uno-res-01.jpg",
+            "assets/images/orig/uno-res-02.jpg",
+            "assets/images/orig/uno-res-03.jpg",
+            "assets/images/orig/uno-res-04.jpg",
+            "assets/images/orig/uno-res-05.jpg",
+            "assets/images/orig/uno-res-06.jpg",
+            "assets/images/orig/uno-res-07.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "Mostra “Acquilunio” — Museo Sant’Orsola",
+            en: "Exhibition “Acquilunio” — Museo Sant’Orsola"
+          },
+          credit: "foto credits Giulia Lenzi",
+          images: [
+            "assets/images/orig/uno-acq-01.jpg",
+            "assets/images/orig/uno-acq-02.jpg",
+            "assets/images/orig/uno-acq-03.jpg",
+            "assets/images/orig/uno-acq-04.jpg",
+            "assets/images/orig/uno-acq-05.jpg",
+            "assets/images/orig/uno-acq-06.jpg",
+            "assets/images/orig/uno-acq-07.jpg",
+            "assets/images/orig/uno-acq-08.jpg",
+            "assets/images/orig/uno-acq-09.jpg",
+            "assets/images/orig/uno-acq-10.jpg",
+            "assets/images/orig/uno-acq-11.jpg",
+            "assets/images/orig/uno-acq-12.jpg",
+            "assets/images/orig/uno-acq-13.jpg",
+            "assets/images/orig/uno-acq-14.jpg",
+            "assets/images/orig/uno-acq-15.jpg",
+            "assets/images/orig/uno-acq-16.jpg",
+            "assets/images/orig/uno-acq-17.jpg"
+          ]
+        }
+      ],
       pdf: null,
       worksBy: ["Andrea Bobo Marescalchi", "Emanuele Caprioli"],
       textsBy: [
@@ -460,8 +568,8 @@ window.TAB_DATA = {
         "Zita Marescalchi"
       ],
       credits: {
-        it: "Progetto grafico: Dania Menafra.",
-        en: "Graphic design: Dania Menafra."
+        it: "Progetto grafico: Dania Menafra. Ph/video credits: Giulia Lenzi.",
+        en: "Graphic design: Dania Menafra. Ph/video credits: Giulia Lenzi."
       },
       paragraphs: {
         it: [
@@ -482,7 +590,30 @@ window.TAB_DATA = {
       bgColor: "#b4c0dc",
       texture: "assets/textures/paper-fiumicina.webp",
       cover: "assets/images/zinesw-fiumicina.webp",
-      gallery: ["assets/images/curatorial-ricette-solari.webp"],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/ricette-01.jpg",
+            "assets/images/orig/ricette-02.jpg",
+            "assets/images/orig/ricette-03.jpg",
+            "assets/images/orig/ricette-04.jpg",
+            "assets/images/orig/ricette-05.jpg",
+            "assets/images/orig/ricette-06.jpg",
+            "assets/images/orig/ricette-07.jpg",
+            "assets/images/orig/ricette-08.jpg",
+            "assets/images/orig/ricette-09.jpg",
+            "assets/images/orig/ricette-10.jpg",
+            "assets/images/orig/ricette-11.jpg",
+            "assets/images/orig/ricette-12.jpg",
+            "assets/images/orig/ricette-13.jpg",
+            "assets/images/orig/ricette-14.jpg",
+            "assets/images/orig/ricette-15.jpg",
+            "assets/images/orig/ricette-16.jpg",
+            "assets/images/orig/ricette-17.jpg",
+            "assets/images/orig/ricette-18.jpg"
+          ]
+        }
+      ],
       pdf: null,
       contributors: [
         "Andrea d’Amore",
@@ -514,7 +645,15 @@ window.TAB_DATA = {
       bgColor: "#c8c1b6",
       texture: "assets/textures/paper-esoeditoriali.webp",
       cover: "assets/images/zinesw-esoeditoriali.webp",
-      gallery: [],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/eso-01.jpg",
+            "assets/images/orig/eso-02.jpg",
+            "assets/images/orig/eso-03.jpg"
+          ]
+        }
+      ],
       pdf: null,
       contributors: [
         "Francesco Ciaponi",
@@ -544,7 +683,39 @@ window.TAB_DATA = {
       bgColor: "#d3c5be",
       texture: "assets/textures/paper-mi-archivio.webp",
       cover: "assets/images/zinesw-mi-archivio.webp",
-      gallery: ["assets/images/curatorial-abitare-3.webp"],
+      slideshows: [
+        {
+          title: {
+            it: "Abitare l’Archivio / Residenza — II edizione",
+            en: "Abitare l’Archivio / Residency — 2nd edition"
+          },
+          credit: "foto credits Margherita Villani",
+          images: [
+            "assets/images/orig/abitare2-hero.jpg",
+            "assets/images/curatorial-abitare-3.webp"
+          ]
+        },
+        {
+          title: {
+            it: "Restituzione pubblica",
+            en: "Public presentation"
+          },
+          credit: "Foto di Filippo Marietti",
+          images: [
+            "assets/images/orig/abitare2-01.jpg",
+            "assets/images/orig/abitare2-02.jpg",
+            "assets/images/orig/abitare2-03.jpg",
+            "assets/images/orig/abitare2-04.jpg",
+            "assets/images/orig/abitare2-05.jpg",
+            "assets/images/orig/abitare2-06.jpg",
+            "assets/images/orig/abitare2-07.jpg",
+            "assets/images/orig/abitare2-08.jpg",
+            "assets/images/orig/abitare2-09.jpg",
+            "assets/images/orig/abitare2-10.jpg",
+            "assets/images/orig/abitare2-11.jpg"
+          ]
+        }
+      ],
       pdf: null,
       contributors: [
         "Paula Aguilera",
@@ -576,7 +747,44 @@ window.TAB_DATA = {
       bgColor: "#c0c6cc",
       texture: "assets/textures/paper-sciarpa.webp",
       cover: "assets/images/zinesw-sciarpa-caruso.webp",
-      gallery: ["assets/images/curatorial-abitare-2.webp"],
+      slideshows: [
+        {
+          title: {
+            it: "Abitare l’Archivio / Residenza — I edizione",
+            en: "Abitare l’Archivio / Residency — 1st edition"
+          },
+          credit: "foto credits Margherita Villani",
+          images: [
+            "assets/images/orig/abitare1-hero.jpg",
+            "assets/images/orig/abitare1-res-01.png",
+            "assets/images/orig/abitare1-res-02.jpg",
+            "assets/images/orig/abitare1-res-03.jpg",
+            "assets/images/orig/abitare1-res-04.jpg",
+            "assets/images/orig/abitare1-res-05.jpg",
+            "assets/images/orig/abitare1-res-06.jpg",
+            "assets/images/orig/abitare1-res-07.jpg",
+            "assets/images/orig/abitare1-res-08.jpg",
+            "assets/images/orig/abitare1-res-09.jpg",
+            "assets/images/orig/abitare1-res-10.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "Restituzione pubblica — Villa Romana",
+            en: "Public presentation — Villa Romana"
+          },
+          images: [
+            "assets/images/orig/abitare1-vr-01.jpg",
+            "assets/images/orig/abitare1-vr-02.jpg",
+            "assets/images/orig/abitare1-vr-03.jpg",
+            "assets/images/orig/abitare1-vr-04.jpg",
+            "assets/images/orig/abitare1-vr-05.jpg",
+            "assets/images/orig/abitare1-vr-06.jpg",
+            "assets/images/orig/abitare1-vr-07.jpg",
+            "assets/images/orig/abitare1-vr-08.jpg"
+          ]
+        }
+      ],
       pdf: null,
       contributors: [
         "Marta Distefano",
@@ -609,7 +817,21 @@ window.TAB_DATA = {
       bgColor: "#c5bdab",
       texture: "assets/textures/paper-cleptocrazia.webp",
       cover: "assets/images/zinesw-cleptocrazia-1.webp",
-      gallery: ["assets/images/zinesw-cleptocrazia-2.webp"],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/clepto-00.jpg",
+            "assets/images/orig/clepto-01.jpg",
+            "assets/images/orig/clepto-02.jpg",
+            "assets/images/orig/clepto-03.jpg",
+            "assets/images/orig/clepto-04.jpg",
+            "assets/images/orig/clepto-05.jpg",
+            "assets/images/orig/clepto-06.jpg",
+            "assets/images/orig/clepto-07.jpg",
+            "assets/images/orig/clepto-08.jpg"
+          ]
+        }
+      ],
       pdf: {
         url: "assets/files/Cleptocrazia_Climate_Change.pdf",
         label: { it: "Scarica Climate Change (13.09.2021, PDF)", en: "Download Climate Change (13.09.2021, PDF)" },
@@ -650,15 +872,33 @@ window.TAB_DATA = {
       date: { it: "Giugno 2023", en: "June 2023" },
       place: "Macelli Freschi, Prato",
       cover: "assets/images/workshop-macelli-1.webp",
-      gallery: ["assets/images/workshop-macelli-2.webp"],
+      slideshows: [
+        {
+          credit: "© Mario Venturella",
+          images: [
+            "assets/images/orig/macelli-01.jpg",
+            "assets/images/orig/macelli-02.jpg",
+            "assets/images/orig/macelli-03.jpg",
+            "assets/images/orig/macelli-04.jpg",
+            "assets/images/orig/macelli-05.jpg",
+            "assets/images/orig/macelli-06.jpg",
+            "assets/images/orig/macelli-07.jpg",
+            "assets/images/orig/macelli-08.jpg",
+            "assets/images/orig/macelli-09.jpg",
+            "assets/images/orig/macelli-10.jpg",
+            "assets/images/orig/macelli-11.jpg",
+            "assets/images/orig/macelli-12.jpg"
+          ]
+        }
+      ],
       pdf: {
         url: "assets/files/TAB_Macelli_Freschi_ED.pdf",
         label: { it: "Scarica Macelli Freschi (PDF)", en: "Download Macelli Freschi (PDF)" },
         size: "1.3 MB"
       },
       credits: {
-        it: "A cura di Lissia Dinoia, Giorgia Giovi, Elisa Vannucci. Facilitato da Codesign Toscana, Criticity, TAB | Take Away Bibliographies. Graphic design: Emma Zerial.",
-        en: "Curated by Lissia Dinoia, Giorgia Giovi, Elisa Vannucci. Facilitated by Codesign Toscana, Criticity, TAB | Take Away Bibliographies. Graphic design: Emma Zerial."
+        it: "A cura di Lissia Dinoia, Giorgia Giovi, Elisa Vannucci. Facilitato da Codesign Toscana, Criticity, TAB | Take Away Bibliographies. Graphic design: Linda Cuscito / Emma Zerial. Foto: © Mario Venturella.",
+        en: "Curated by Lissia Dinoia, Giorgia Giovi, Elisa Vannucci. Facilitated by Codesign Toscana, Criticity, TAB | Take Away Bibliographies. Graphic design: Linda Cuscito / Emma Zerial. Photos: © Mario Venturella."
       },
       paragraphs: {
         it: [
@@ -676,7 +916,14 @@ window.TAB_DATA = {
       date: { it: "Giugno 2023", en: "June 2023" },
       place: "Lavanderia a Vapore, Collegno (Torino)",
       cover: "assets/images/workshop-research-camping.webp",
-      gallery: [],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/research-01.jpg",
+            "assets/images/workshop-research-camping.webp"
+          ]
+        }
+      ],
       pdf: null,
       credits: {
         it: "A cura di Daria Greco, Ambra Pittoni, Teodora Grano. Facilitato da TAB | Take Away Bibliographies. Graphic design: Linda Cuscito.",
@@ -700,7 +947,17 @@ window.TAB_DATA = {
       date: { it: "Novembre – Dicembre 2021", en: "November – December 2021" },
       place: "Archivio Luciano Caruso, Firenze",
       cover: "assets/images/workshop-stupor.webp",
-      gallery: [],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/stupor-01.jpg",
+            "assets/images/orig/stupor-02.jpg",
+            "assets/images/orig/stupor-03.jpg",
+            "assets/images/orig/stupor-04.jpg",
+            "assets/images/orig/stupor-05.jpg"
+          ]
+        }
+      ],
       pdf: null,
       credits: {
         it: "In collaborazione tra Archivio Luciano Caruso e TAB_zine.",
@@ -724,7 +981,15 @@ window.TAB_DATA = {
       date: { it: "Luglio 2020", en: "July 2020" },
       place: "Villa Romana, Firenze",
       cover: "assets/images/workshop-facilities.webp",
-      gallery: [],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/facilities-01.jpg",
+            "assets/images/orig/facilities-02.png",
+            "assets/images/orig/facilities-03.jpg"
+          ]
+        }
+      ],
       pdf: null,
       credits: {
         it: "Organizzato da TAB_zine e Codesign Toscana presso la Scuola Popolare per Villa Romana.",
@@ -748,7 +1013,14 @@ window.TAB_DATA = {
       date: { it: "Maggio 2019", en: "May 2019" },
       place: "Archivio Primo Moroni, C.S.O.A. COX18, Milano",
       cover: "assets/images/workshop-cosho-in-tasca.webp",
-      gallery: [],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/cosho-01.png",
+            "assets/images/workshop-cosho-in-tasca.webp"
+          ]
+        }
+      ],
       pdf: null,
       credits: {
         it: "Per Nobody’s Indiscipline 2019.",
@@ -774,7 +1046,35 @@ window.TAB_DATA = {
       date: { it: "Febbraio – Marzo 2026", en: "February – March 2026" },
       place: "Circolo Arci Porta al Prato, Firenze",
       cover: "assets/images/curatorial-lpsi.webp",
-      gallery: ["assets/images/zinesw-lpsi.webp"],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/lpsi-proj-01.jpg",
+            "assets/images/orig/lpsi-proj-02.jpg",
+            "assets/images/orig/lpsi-proj-03.jpg",
+            "assets/images/orig/lpsi-proj-04.jpg",
+            "assets/images/orig/lpsi-proj-05.jpg",
+            "assets/images/orig/lpsi-proj-06.jpg",
+            "assets/images/orig/lpsi-proj-07.jpg",
+            "assets/images/orig/lpsi-proj-08.jpg",
+            "assets/images/orig/lpsi-proj-09.jpg",
+            "assets/images/orig/lpsi-proj-10.jpg",
+            "assets/images/orig/lpsi-proj-11.jpg",
+            "assets/images/orig/lpsi-proj-12.jpg",
+            "assets/images/orig/lpsi-proj-13.jpg",
+            "assets/images/orig/lpsi-proj-14.jpg",
+            "assets/images/orig/lpsi-proj-15.jpg",
+            "assets/images/orig/lpsi-proj-16.jpg",
+            "assets/images/orig/lpsi-proj-17.jpg",
+            "assets/images/orig/lpsi-proj-18.jpg",
+            "assets/images/orig/lpsi-proj-19.jpg",
+            "assets/images/orig/lpsi-proj-20.jpg",
+            "assets/images/orig/lpsi-proj-21.jpg",
+            "assets/images/orig/lpsi-proj-22.jpg",
+            "assets/images/orig/lpsi-proj-23.jpg"
+          ]
+        }
+      ],
       pdf: {
         url: "assets/files/LPSI_Le_Parole_Sono_Importanti.pdf",
         label: { it: "Scarica la fanzine LPSI (PDF)", en: "Download LPSI fanzine (PDF)" },
@@ -799,7 +1099,54 @@ window.TAB_DATA = {
       date: { it: "Settembre 2025 – Gennaio 2026", en: "September 2025 – January 2026" },
       place: "Archivio Andrea Marescalchi / Museo Sant’Orsola, Firenze",
       cover: "assets/images/curatorial-uno-qualcuno.webp",
-      gallery: ["assets/images/zinesw-uno-qualcuno.webp"],
+      credits: {
+        it: "Graphic design: Dania Menafra · Ph/video credits: Giulia Lenzi.",
+        en: "Graphic design: Dania Menafra · Ph/video credits: Giulia Lenzi."
+      },
+      slideshows: [
+        {
+          title: {
+            it: "Residenza — Archivio Andrea Marescalchi",
+            en: "Residency — Archivio Andrea Marescalchi"
+          },
+          credit: "foto credits Giulia Lenzi",
+          images: [
+            "assets/images/orig/uno-res-01.jpg",
+            "assets/images/orig/uno-res-02.jpg",
+            "assets/images/orig/uno-res-03.jpg",
+            "assets/images/orig/uno-res-04.jpg",
+            "assets/images/orig/uno-res-05.jpg",
+            "assets/images/orig/uno-res-06.jpg",
+            "assets/images/orig/uno-res-07.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "Mostra “Acquilunio” — Museo Sant’Orsola",
+            en: "Exhibition “Acquilunio” — Museo Sant’Orsola"
+          },
+          credit: "foto credits Giulia Lenzi",
+          images: [
+            "assets/images/orig/uno-acq-01.jpg",
+            "assets/images/orig/uno-acq-02.jpg",
+            "assets/images/orig/uno-acq-03.jpg",
+            "assets/images/orig/uno-acq-04.jpg",
+            "assets/images/orig/uno-acq-05.jpg",
+            "assets/images/orig/uno-acq-06.jpg",
+            "assets/images/orig/uno-acq-07.jpg",
+            "assets/images/orig/uno-acq-08.jpg",
+            "assets/images/orig/uno-acq-09.jpg",
+            "assets/images/orig/uno-acq-10.jpg",
+            "assets/images/orig/uno-acq-11.jpg",
+            "assets/images/orig/uno-acq-12.jpg",
+            "assets/images/orig/uno-acq-13.jpg",
+            "assets/images/orig/uno-acq-14.jpg",
+            "assets/images/orig/uno-acq-15.jpg",
+            "assets/images/orig/uno-acq-16.jpg",
+            "assets/images/orig/uno-acq-17.jpg"
+          ]
+        }
+      ],
       pdf: null,
       paragraphs: {
         it: [
@@ -820,7 +1167,30 @@ window.TAB_DATA = {
       date: { it: "Agosto 2025", en: "August 2025" },
       place: "Val di Fiemme / Bellamonte / Bolzano",
       cover: "assets/images/curatorial-ricette-solari.webp",
-      gallery: ["assets/images/zinesw-fiumicina.webp"],
+      slideshows: [
+        {
+          images: [
+            "assets/images/orig/ricette-01.jpg",
+            "assets/images/orig/ricette-02.jpg",
+            "assets/images/orig/ricette-03.jpg",
+            "assets/images/orig/ricette-04.jpg",
+            "assets/images/orig/ricette-05.jpg",
+            "assets/images/orig/ricette-06.jpg",
+            "assets/images/orig/ricette-07.jpg",
+            "assets/images/orig/ricette-08.jpg",
+            "assets/images/orig/ricette-09.jpg",
+            "assets/images/orig/ricette-10.jpg",
+            "assets/images/orig/ricette-11.jpg",
+            "assets/images/orig/ricette-12.jpg",
+            "assets/images/orig/ricette-13.jpg",
+            "assets/images/orig/ricette-14.jpg",
+            "assets/images/orig/ricette-15.jpg",
+            "assets/images/orig/ricette-16.jpg",
+            "assets/images/orig/ricette-17.jpg",
+            "assets/images/orig/ricette-18.jpg"
+          ]
+        }
+      ],
       pdf: null,
       paragraphs: {
         it: [
@@ -839,7 +1209,37 @@ window.TAB_DATA = {
       date: { it: "Agosto 2025", en: "August 2025" },
       place: "Pollinaria, Abruzzo — Video Sound Art",
       cover: "assets/images/curatorial-dialoghi.webp",
-      gallery: ["assets/images/zinesw-dialoghi-sottosuolo.webp"],
+      slideshows: [
+        {
+          title: {
+            it: "Tuning for relationships — Sofia Salvatori",
+            en: "Tuning for relationships — Sofia Salvatori"
+          },
+          images: [
+            "assets/images/orig/dialoghi-tfr-01.jpg",
+            "assets/images/orig/dialoghi-tfr-02.jpg",
+            "assets/images/orig/dialoghi-tfr-03.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "Residenza — Pollinaria / Video Sound Art",
+            en: "Residency — Pollinaria / Video Sound Art"
+          },
+          images: [
+            "assets/images/orig/dialoghi-res-01.jpg",
+            "assets/images/orig/dialoghi-res-02.jpg",
+            "assets/images/orig/dialoghi-res-03.jpg",
+            "assets/images/orig/dialoghi-res-04.jpg",
+            "assets/images/orig/dialoghi-res-05.jpg",
+            "assets/images/orig/dialoghi-res-06.jpg",
+            "assets/images/orig/dialoghi-res-07.jpg",
+            "assets/images/orig/dialoghi-res-08.jpg",
+            "assets/images/orig/dialoghi-res-09.jpg",
+            "assets/images/orig/dialoghi-res-10.jpg"
+          ]
+        }
+      ],
       pdf: null,
       paragraphs: {
         it: [
@@ -858,9 +1258,68 @@ window.TAB_DATA = {
       date: { it: "Aprile – Dicembre 2024", en: "April – December 2024" },
       place: "Archivio Luciano Caruso, Firenze",
       cover: "assets/images/curatorial-abitare-1.webp",
-      gallery: [
-        "assets/images/curatorial-abitare-2.webp",
-        "assets/images/curatorial-abitare-3.webp"
+      credits: {
+        it: "Foto: Margherita Villani, Filippo Marietti, Alberto Nidola.",
+        en: "Photos: Margherita Villani, Filippo Marietti, Alberto Nidola."
+      },
+      slideshows: [
+        {
+          title: {
+            it: "II edizione — Restituzione pubblica (Mi archivio da sola-o)",
+            en: "2nd edition — Public presentation (Mi archivio da sola-o)"
+          },
+          credit: "foto credits Margherita Villani · Foto di Filippo Marietti",
+          images: [
+            "assets/images/orig/abitare2-hero.jpg",
+            "assets/images/orig/abitare2-01.jpg",
+            "assets/images/orig/abitare2-02.jpg",
+            "assets/images/orig/abitare2-03.jpg",
+            "assets/images/orig/abitare2-04.jpg",
+            "assets/images/orig/abitare2-05.jpg",
+            "assets/images/orig/abitare2-06.jpg",
+            "assets/images/orig/abitare2-07.jpg",
+            "assets/images/orig/abitare2-08.jpg",
+            "assets/images/orig/abitare2-09.jpg",
+            "assets/images/orig/abitare2-10.jpg",
+            "assets/images/orig/abitare2-11.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "I edizione — Residenza (La sciarpa di Luciano Caruso)",
+            en: "1st edition — Residency (La sciarpa di Luciano Caruso)"
+          },
+          credit: "foto credits Margherita Villani",
+          images: [
+            "assets/images/orig/abitare1-hero.jpg",
+            "assets/images/orig/abitare1-res-01.png",
+            "assets/images/orig/abitare1-res-02.jpg",
+            "assets/images/orig/abitare1-res-03.jpg",
+            "assets/images/orig/abitare1-res-04.jpg",
+            "assets/images/orig/abitare1-res-05.jpg",
+            "assets/images/orig/abitare1-res-06.jpg",
+            "assets/images/orig/abitare1-res-07.jpg",
+            "assets/images/orig/abitare1-res-08.jpg",
+            "assets/images/orig/abitare1-res-09.jpg",
+            "assets/images/orig/abitare1-res-10.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "I edizione — Restituzione pubblica a Villa Romana",
+            en: "1st edition — Public presentation at Villa Romana"
+          },
+          images: [
+            "assets/images/orig/abitare1-vr-01.jpg",
+            "assets/images/orig/abitare1-vr-02.jpg",
+            "assets/images/orig/abitare1-vr-03.jpg",
+            "assets/images/orig/abitare1-vr-04.jpg",
+            "assets/images/orig/abitare1-vr-05.jpg",
+            "assets/images/orig/abitare1-vr-06.jpg",
+            "assets/images/orig/abitare1-vr-07.jpg",
+            "assets/images/orig/abitare1-vr-08.jpg"
+          ]
+        }
       ],
       pdf: null,
       participants: {
@@ -899,13 +1358,48 @@ window.TAB_DATA = {
       place: "Firenze · Prato · Berlino",
       cover: "assets/images/special-wildcare-cover.jpg",
       coverPos: "center 68%",
-      gallery: [
-        "assets/images/special-wildcare-riottosa-1.jpg",
-        "assets/images/special-wildcare-riottosa-2.jpg",
-        "assets/images/special-wildcare-riottosa-3.jpg",
-        "assets/images/special-wildcare-training-1.jpg",
-        "assets/images/special-wildcare-training-2.jpg",
-        "assets/images/special-wildcare-training-3.jpg"
+      slideshows: [
+        {
+          title: {
+            it: "WILD:CARE & Passæggi Sonori",
+            en: "WILD:CARE & Passæggi Sonori"
+          },
+          credit: "foto credits Luca Del Pia, Marco Berni",
+          images: [
+            "assets/images/orig/wildcare-orig-01.jpg",
+            "assets/images/orig/wildcare-orig-02.jpg",
+            "assets/images/orig/wildcare-orig-03.jpg",
+            "assets/images/orig/wildcare-orig-04.jpg",
+            "assets/images/orig/wildcare-orig-05.jpg",
+            "assets/images/orig/wildcare-orig-06.jpg",
+            "assets/images/orig/wildcare-orig-07.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "WILD:CARE @ La Riottosa (Firenze)",
+            en: "WILD:CARE @ La Riottosa (Florence)"
+          },
+          credit: "foto credits Ginevra Veloci",
+          images: [
+            "assets/images/special-wildcare-cover.jpg",
+            "assets/images/special-wildcare-riottosa-1.jpg",
+            "assets/images/special-wildcare-riottosa-2.jpg",
+            "assets/images/special-wildcare-riottosa-3.jpg"
+          ]
+        },
+        {
+          title: {
+            it: "WILD:CARE Training — Centro Pecci (Prato)",
+            en: "WILD:CARE Training — Centro Pecci (Prato)"
+          },
+          credit: "foto credits Luca Del Pia / Centro Pecci",
+          images: [
+            "assets/images/special-wildcare-training-1.jpg",
+            "assets/images/special-wildcare-training-2.jpg",
+            "assets/images/special-wildcare-training-3.jpg"
+          ]
+        }
       ],
       pdf: null,
       links: [

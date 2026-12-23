@@ -96,6 +96,144 @@
 
     const footerLoc = document.getElementById("footer-location");
     if (footerLoc) footerLoc.textContent = u.footerLocation;
+
+    const footerStatuto = document.getElementById("footer-statuto");
+    if (footerStatuto && u.footerStatuto) footerStatuto.textContent = u.footerStatuto;
+  }
+
+  /* ------------------------------------------------------------------------
+     Interactive Slideshow Renderer & Controller (with photo credits)
+     ------------------------------------------------------------------------ */
+  function renderSlideshowsHtml(item) {
+    const u = ui();
+    let groups = [];
+    if (Array.isArray(item.slideshows) && item.slideshows.length) {
+      groups = item.slideshows.filter((s) => s && Array.isArray(s.images) && s.images.length);
+    } else if (Array.isArray(item.gallery) && item.gallery.length) {
+      groups = [{ images: item.gallery, credit: item.photoCredits || "" }];
+    }
+    if (!groups.length) return "";
+
+    return `
+      <div class="detail-slideshows">
+        <p class="eyebrow">${esc(u.galleryLabel)}</p>
+        ${groups
+          .map((grp, gIdx) => {
+            const total = grp.images.length;
+            const pad2 = (n) => String(n).padStart(2, "0");
+            const titleStr = grp.title ? t(grp.title) : "";
+            const creditStr = grp.credit ? t(grp.credit) : "";
+            const multi = total > 1;
+
+            return `
+              <div class="slideshow" data-slideshow="${gIdx}" tabindex="0" aria-roledescription="carousel" aria-label="${esc(titleStr || item.title)}">
+                ${titleStr ? `<h2 class="slideshow-title">${esc(titleStr)}</h2>` : ""}
+                <div class="slideshow-stage">
+                  ${grp.images
+                    .map(
+                      (src, idx) => `
+                    <figure class="slideshow-slide${idx === 0 ? " is-active" : ""}" data-slide="${idx}" aria-hidden="${idx === 0 ? "false" : "true"}">
+                      <img src="${esc(src)}" alt="${esc(titleStr || item.title)} (${idx + 1}/${total})" loading="${idx === 0 ? "eager" : "lazy"}" draggable="false" />
+                    </figure>`
+                    )
+                    .join("")}
+                  ${
+                    multi
+                      ? `<button type="button" class="slideshow-nav slideshow-prev" data-dir="-1" aria-label="${esc(u.slidePrev)}">←</button>
+                         <button type="button" class="slideshow-nav slideshow-next" data-dir="1" aria-label="${esc(u.slideNext)}">→</button>`
+                      : ""
+                  }
+                </div>
+                <div class="slideshow-bar">
+                  <span class="slideshow-credit">${creditStr ? esc(creditStr) : ""}</span>
+                  ${
+                    multi
+                      ? `<div class="slideshow-meta">
+                           <div class="slideshow-dots" role="tablist">
+                             ${grp.images
+                               .map(
+                                 (_, idx) =>
+                                   `<button type="button" class="slideshow-dot${idx === 0 ? " is-active" : ""}" data-go="${idx}" aria-label="Slide ${idx + 1}"></button>`
+                               )
+                               .join("")}
+                           </div>
+                           <span class="slideshow-counter"><span class="slideshow-cur">01</span> / ${pad2(total)}</span>
+                         </div>`
+                      : ""
+                  }
+                </div>
+              </div>
+            `;
+          })
+          .join("")}
+      </div>
+    `;
+  }
+
+  function bindSlideshows() {
+    document.querySelectorAll(".slideshow").forEach((root) => {
+      const slides = Array.from(root.querySelectorAll(".slideshow-slide"));
+      if (slides.length <= 1) return;
+
+      const dots = Array.from(root.querySelectorAll(".slideshow-dot"));
+      const curEl = root.querySelector(".slideshow-cur");
+      const stage = root.querySelector(".slideshow-stage");
+      let current = 0;
+
+      function goTo(nextIdx) {
+        current = ((nextIdx % slides.length) + slides.length) % slides.length;
+        slides.forEach((s, i) => {
+          const active = i === current;
+          s.classList.toggle("is-active", active);
+          s.setAttribute("aria-hidden", active ? "false" : "true");
+        });
+        dots.forEach((d, i) => d.classList.toggle("is-active", i === current));
+        if (curEl) curEl.textContent = String(current + 1).padStart(2, "0");
+      }
+
+      root.querySelectorAll("[data-dir]").forEach((btn) => {
+        btn.addEventListener("click", (e) => {
+          e.stopPropagation();
+          goTo(current + Number(btn.getAttribute("data-dir")));
+        });
+      });
+
+      dots.forEach((dot) => {
+        dot.addEventListener("click", () => {
+          goTo(Number(dot.getAttribute("data-go")));
+        });
+      });
+
+      if (stage) {
+        let startX = null;
+        stage.addEventListener("pointerdown", (e) => {
+          if (e.target.closest("button")) return;
+          startX = e.clientX;
+        });
+        stage.addEventListener("pointerup", (e) => {
+          if (e.target.closest("button") || startX === null) return;
+          const dx = e.clientX - startX;
+          startX = null;
+          if (Math.abs(dx) > 36) {
+            goTo(current + (dx < 0 ? 1 : -1));
+          } else {
+            const rect = stage.getBoundingClientRect();
+            const relX = e.clientX - rect.left;
+            goTo(current + (relX < rect.width * 0.42 ? -1 : 1));
+          }
+        });
+      }
+
+      root.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowLeft") {
+          e.preventDefault();
+          goTo(current - 1);
+        } else if (e.key === "ArrowRight") {
+          e.preventDefault();
+          goTo(current + 1);
+        }
+      });
+    });
   }
 
   /* ------------------------------------------------------------------------
@@ -313,7 +451,7 @@
             <span class="mono-meta">${esc(t(a.files[0].label))} · ${esc(a.files[0].size)}</span>
           </div>
           <a class="btn" href="${esc(a.files[0].url)}" download target="_blank" rel="noopener">
-            ${esc(u.downloadManifesto)} ↗
+            ${esc(u.downloadStatuto || u.downloadManifesto)} ↗
           </a>
         </div>
 
@@ -426,16 +564,10 @@
             <img src="${esc(z.cover)}" alt="${esc(z.num)} ${esc(z.title)}" />
           </div>
         </div>
-        ${
-          z.gallery.length
-            ? `<div class="detail-gallery">
-                <p class="eyebrow">${esc(u.galleryLabel)}</p>
-                ${z.gallery.map((g) => `<img src="${esc(g)}" alt="${esc(z.title)}" loading="lazy" />`).join("")}
-               </div>`
-            : ""
-        }
+        ${renderSlideshowsHtml(z)}
       </section>
     `;
+    bindSlideshows();
   }
 
   function renderZinesWList() {
@@ -525,16 +657,10 @@
             <img src="${esc(z.cover)}" alt="${esc(z.title)}" />
           </div>
         </div>
-        ${
-          z.gallery && z.gallery.length
-            ? `<div class="detail-gallery">
-                <p class="eyebrow">${esc(u.galleryLabel)}</p>
-                ${z.gallery.map((g) => `<img src="${esc(g)}" alt="${esc(z.title)}" loading="lazy" />`).join("")}
-               </div>`
-            : ""
-        }
+        ${renderSlideshowsHtml(z)}
       </section>
     `;
+    bindSlideshows();
   }
 
   function getCollectionMeta(kind) {
@@ -673,16 +799,10 @@
             <img src="${esc(item.cover)}" alt="${esc(item.title)}" />
           </div>
         </div>
-        ${
-          item.gallery && item.gallery.length
-            ? `<div class="detail-gallery">
-                <p class="eyebrow">${esc(u.galleryLabel)}</p>
-                ${item.gallery.map((g) => `<img src="${esc(g)}" alt="${esc(item.title)}" loading="lazy" />`).join("")}
-               </div>`
-            : ""
-        }
+        ${renderSlideshowsHtml(item)}
       </section>
     `;
+    bindSlideshows();
   }
 
   /* ------------------------------------------------------------------------
