@@ -1,6 +1,6 @@
 # Documentazione Tecnica ed Editoriale — Nuovo Sito TAB (Take Away Bibliographies)
 
-**Ultimo aggiornamento:** 21 dicembre 2026 — Prototipo indipendente completo e verificato  
+**Ultimo aggiornamento:** 23 dicembre 2026 — Navigazione laterale sinistra nello stile storico TAB + prototipo completo e verificato  
 **Directory di progetto:** `/home/antigravity/sito-tab`
 
 ---

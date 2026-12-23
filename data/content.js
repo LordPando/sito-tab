@@ -9,13 +9,15 @@ window.TAB_DATA = {
     it: {
       brandSub: "Take Away Bibliographies",
       nav: {
-        home: "Home",
-        about: "About TAB",
+        home: "HOME",
+        about: "ABOUT TAB",
         zines: "ZINEs",
         zinesW: "ZINEs w/",
-        workshop: "Workshop",
-        projects: "Progetti Curatoriali"
+        workshop: "WORKSHOP",
+        projects: "PROGETTI CURATORIALI"
       },
+      workshopTitle: "Workshop",
+      projectsTitle: "Progetti Curatoriali",
       menuOpen: "Menu",
       menuClose: "Chiudi",
       homeHeadline: "Raccolta e condivisione di bibliografie per abbracciare e vivere collettivamente la complessità contemporanea.",
@@ -84,13 +86,15 @@ window.TAB_DATA = {
     en: {
       brandSub: "Take Away Bibliographies",
       nav: {
-        home: "Home",
-        about: "About TAB",
+        home: "HOME",
+        about: "ABOUT TAB",
         zines: "ZINEs",
         zinesW: "ZINEs w/",
-        workshop: "Workshop",
-        projects: "Curatorial Projects"
+        workshop: "WORKSHOP",
+        projects: "CURATORIAL PROJECTS"
       },
+      workshopTitle: "Workshop",
+      projectsTitle: "Curatorial Projects",
       menuOpen: "Menu",
       menuClose: "Close",
       homeHeadline: "Bibliographies collection and sharing to collectively embrace and enjoy contemporary complexity.",

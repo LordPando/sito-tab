@@ -23,26 +23,62 @@
 </head>
 <body>
   <header class="site-header">
-    <a class="brand-link" href="#/" id="brand-link">
-      <span class="wordmark-tab">TAB</span>
-      <span class="wordmark-sub" id="brand-sub">Take Away Bibliographies</span>
+    <a class="brand-link" href="#/" id="brand-link" aria-label="TAB — Take Away Bibliographies (Home)">
+      <img
+        class="brand-logo"
+        src="assets/images/hero-logo-vertical.webp"
+        alt="TAB — Take Away Bibliographies"
+        width="82"
+        height="145"
+      />
+      <span class="wordmark-mobile" aria-hidden="true">TAB</span>
     </a>
 
-    <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
-      <a class="nav-link" href="#/" data-nav="home" id="nav-home">Home</a>
-      <a class="nav-link" href="#/about" data-nav="about" id="nav-about">About TAB</a>
-      <a class="nav-link" href="#/zines" data-nav="zines" id="nav-zines">ZINEs</a>
-      <a class="nav-link" href="#/zines-w" data-nav="zinesW" id="nav-zines-w">ZINEs w/</a>
-      <a class="nav-link" href="#/workshop" data-nav="workshop" id="nav-workshop">Workshop</a>
-      <a class="nav-link" href="#/projects" data-nav="projects" id="nav-projects">Progetti Curatoriali</a>
-    </nav>
+    <div class="sidebar-body" id="sidebar-drawer">
+      <nav class="main-nav" id="main-nav" aria-label="Navigazione principale">
+        <a class="nav-link" href="#/about" data-nav="about" id="nav-about">ABOUT TAB</a>
+        <a class="nav-link" href="#/zines" data-nav="zines" id="nav-zines">ZINEs</a>
+        <a class="nav-link" href="#/zines-w" data-nav="zinesW" id="nav-zines-w">ZINEs w/</a>
+        <a class="nav-link nav-link-spaced" href="#/workshop" data-nav="workshop" id="nav-workshop">WORKSHOP</a>
+        <a class="nav-link" href="#/projects" data-nav="projects" id="nav-projects">PROGETTI CURATORIALI</a>
+      </nav>
+
+      <div class="sidebar-social" aria-label="Contatti e social">
+        <a
+          class="social-icon-link"
+          href="https://www.instagram.com/tab_zine/"
+          target="_blank"
+          rel="noopener"
+          aria-label="Instagram @tab_zine"
+          title="Instagram @tab_zine"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
+            <circle cx="12" cy="12" r="4.2" />
+            <circle cx="17.6" cy="6.4" r="1" fill="currentColor" stroke="none" />
+          </svg>
+        </a>
+        <a
+          class="social-icon-link"
+          href="mailto:takeawaybibliographies@gmail.com"
+          aria-label="Email takeawaybibliographies@gmail.com"
+          title="takeawaybibliographies@gmail.com"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="2.5" y="4.5" width="19" height="15" rx="1.5" />
+            <path d="M3 5.5L12 13L21 5.5" />
+          </svg>
+        </a>
+      </div>
+    </div>
 
     <div class="header-controls">
       <div class="lang-switch" role="group" aria-label="Lingua / Language">
         <button type="button" class="lang-btn is-active" data-lang="it" id="lang-it" aria-pressed="true">ITA</button>
+        <span class="lang-sep" aria-hidden="true">/</span>
         <button type="button" class="lang-btn" data-lang="en" id="lang-en" aria-pressed="false">ENG</button>
       </div>
-      <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="main-nav" aria-expanded="false">
+      <button type="button" class="menu-toggle" id="menu-toggle" aria-controls="sidebar-drawer" aria-expanded="false">
         Menu
       </button>
     </div>

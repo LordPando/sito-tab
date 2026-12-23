@@ -12,6 +12,8 @@
   const DATA = window.TAB_DATA;
   const appEl = document.getElementById("app");
   const navEl = document.getElementById("main-nav");
+  const drawerEl = document.getElementById("sidebar-drawer") || navEl;
+  const brandLink = document.getElementById("brand-link");
   const menuBtn = document.getElementById("menu-toggle");
 
   let lang = localStorage.getItem("tab_lang") || "it";
@@ -68,6 +70,14 @@
     const brandSub = document.getElementById("brand-sub");
     if (brandSub) brandSub.textContent = u.brandSub;
 
+    if (brandLink) {
+      if (activeKey === "home") {
+        brandLink.setAttribute("aria-current", "page");
+      } else {
+        brandLink.removeAttribute("aria-current");
+      }
+    }
+
     document.querySelectorAll("[data-nav]").forEach((link) => {
       const key = link.getAttribute("data-nav");
       link.textContent = u.nav[key];
@@ -79,8 +89,8 @@
       btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
     });
 
-    if (menuBtn) {
-      const isOpen = navEl.classList.contains("is-open");
+    if (menuBtn && drawerEl) {
+      const isOpen = drawerEl.classList.contains("is-open");
       menuBtn.textContent = isOpen ? u.menuClose : u.menuOpen;
     }
 
@@ -551,7 +561,7 @@
     appEl.innerHTML = `
       <section class="view container section-pad">
         <p class="eyebrow">${esc(isWorkshop ? u.workshopEyebrow : u.projectsEyebrow)}</p>
-        <h1 class="display-title">${esc(isWorkshop ? u.nav.workshop : u.nav.projects)}</h1>
+        <h1 class="display-title">${esc(isWorkshop ? u.workshopTitle || u.nav.workshop : u.projectsTitle || u.nav.projects)}</h1>
         <p class="lead">${esc(isWorkshop ? u.workshopIntro : u.projectsIntro)}</p>
         <div class="editorial-grid">${cards}</div>
       </section>
@@ -622,7 +632,8 @@
     const section = parts[0] || "";
     const slug = parts[1] || "";
 
-    navEl.classList.remove("is-open");
+    if (drawerEl) drawerEl.classList.remove("is-open");
+    if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
 
     if (!section) {
       updateChrome("home");
@@ -668,11 +679,19 @@
     });
   });
 
-  if (menuBtn) {
+  if (menuBtn && drawerEl) {
     menuBtn.addEventListener("click", () => {
-      const open = navEl.classList.toggle("is-open");
+      const open = drawerEl.classList.toggle("is-open");
       menuBtn.textContent = open ? ui().menuClose : ui().menuOpen;
       menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && drawerEl.classList.contains("is-open")) {
+        drawerEl.classList.remove("is-open");
+        menuBtn.textContent = ui().menuOpen;
+        menuBtn.setAttribute("aria-expanded", "false");
+      }
     });
   }
 
