@@ -11,10 +11,7 @@
 
   const DATA = window.TAB_DATA;
   const appEl = document.getElementById("app");
-  const navEl = document.getElementById("main-nav");
-  const drawerEl = document.getElementById("sidebar-drawer") || navEl;
   const brandLink = document.getElementById("brand-link");
-  const menuBtn = document.getElementById("menu-toggle");
 
   let lang = localStorage.getItem("tab_lang") || "it";
   if (lang !== "it" && lang !== "en") lang = "it";
@@ -88,11 +85,6 @@
       btn.classList.toggle("is-active", btn.getAttribute("data-lang") === lang);
       btn.setAttribute("aria-pressed", btn.getAttribute("data-lang") === lang ? "true" : "false");
     });
-
-    if (menuBtn && drawerEl) {
-      const isOpen = drawerEl.classList.contains("is-open");
-      menuBtn.textContent = isOpen ? u.menuClose : u.menuOpen;
-    }
 
     const footerLoc = document.getElementById("footer-location");
     if (footerLoc) footerLoc.textContent = u.footerLocation;
@@ -814,9 +806,6 @@
     const section = parts[0] || "";
     const slug = parts[1] || "";
 
-    if (drawerEl) drawerEl.classList.remove("is-open");
-    if (menuBtn) menuBtn.setAttribute("aria-expanded", "false");
-
     if (!section) {
       updateChrome("home");
       renderHome();
@@ -864,22 +853,6 @@
       }
     });
   });
-
-  if (menuBtn && drawerEl) {
-    menuBtn.addEventListener("click", () => {
-      const open = drawerEl.classList.toggle("is-open");
-      menuBtn.textContent = open ? ui().menuClose : ui().menuOpen;
-      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-    });
-
-    document.addEventListener("keydown", (e) => {
-      if (e.key === "Escape" && drawerEl.classList.contains("is-open")) {
-        drawerEl.classList.remove("is-open");
-        menuBtn.textContent = ui().menuOpen;
-        menuBtn.setAttribute("aria-expanded", "false");
-      }
-    });
-  }
 
   window.addEventListener("hashchange", route);
   route();
